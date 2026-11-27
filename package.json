@@ -1,0 +1,18 @@
+{
+  "name": "csc-computer-education-site",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./dist/styles.css --minify",
+    "build:js": "esbuild site-react.jsx --bundle --minify --tree-shaking=true --define:process.env.NODE_ENV=\\\"production\\\" --outfile=site-react.bundle.js --format=iife --target=es2020 --jsx=automatic && esbuild home-react.jsx --bundle --minify --tree-shaking=true --define:process.env.NODE_ENV=\\\"production\\\" --outfile=dist/home-react.bundle.js --format=iife --target=es2020 --jsx=automatic",
+    "build": "npm run build:css && npm run build:js"
+  },
+  "dependencies": {
+    "motion": "^14.14.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^3.4.0"
+  }
+}

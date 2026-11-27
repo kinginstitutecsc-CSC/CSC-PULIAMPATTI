@@ -1,0 +1,162 @@
+.lab-panorama {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  background: #e7e0d6;
+  color: #fff;
+  isolation: isolate;
+}
+
+.lab-panorama__fallback,
+.lab-panorama__canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.lab-panorama__fallback {
+  object-fit: cover;
+  object-position: center;
+}
+
+.lab-panorama__canvas {
+  z-index: 1;
+  opacity: 0;
+  cursor: grab;
+  touch-action: none;
+  transition: opacity 240ms ease;
+}
+
+.lab-panorama.is-ready .lab-panorama__canvas {
+  opacity: 1;
+}
+
+.lab-panorama__canvas:active {
+  cursor: grabbing;
+}
+
+.lab-panorama__canvas:focus-visible {
+  outline: 3px solid #f0a878;
+  outline-offset: -5px;
+}
+
+.lab-panorama__vignette {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(28, 24, 21, .22), transparent 23%, transparent 58%, rgba(28, 24, 21, .62));
+  pointer-events: none;
+}
+
+.lab-panorama__controls {
+  position: absolute;
+  z-index: 3;
+  top: .8rem;
+  right: .8rem;
+  left: .8rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  pointer-events: none;
+}
+
+.lab-panorama__hint,
+.lab-panorama__reset {
+  border: 0;
+  border-radius: 999px;
+  background: rgba(58, 48, 42, .62);
+  color: #fffaf1;
+  font: 700 .58rem/1.2 Manrope, sans-serif;
+  letter-spacing: .06em;
+  backdrop-filter: blur(8px);
+}
+
+.lab-panorama__hint {
+  padding: .5rem .65rem;
+}
+
+.lab-panorama__reset {
+  padding: .5rem .7rem;
+  cursor: pointer;
+  pointer-events: auto;
+  letter-spacing: 0;
+}
+
+.lab-panorama__reset:hover,
+.lab-panorama__reset:focus-visible {
+  background: #c2652a;
+}
+
+.lab-panorama__reset:focus-visible {
+  outline: 2px solid #fffaf1;
+  outline-offset: 2px;
+}
+
+.lab-panorama__caption {
+  position: absolute;
+  z-index: 3;
+  right: 1rem;
+  bottom: 1rem;
+  left: 1rem;
+  pointer-events: none;
+}
+
+.lab-panorama__caption p {
+  margin: 0;
+  font: italic 400 clamp(.95rem, 1.6vw, 1.2rem)/1.3 "EB Garamond", Georgia, serif;
+}
+
+.lab-panorama__caption span {
+  display: block;
+  margin-top: .25rem;
+  color: #fbe8d8;
+  font: 700 .58rem/1.3 Manrope, sans-serif;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.lab-panorama__error {
+  position: absolute;
+  z-index: 4;
+  top: 50%;
+  left: 50%;
+  width: max-content;
+  max-width: calc(100% - 2rem);
+  margin: 0;
+  padding: .5rem .7rem;
+  border-radius: .5rem;
+  background: rgba(58, 48, 42, .8);
+  color: #fff;
+  font: 600 .75rem/1.4 Manrope, sans-serif;
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+
+@media (max-width: 640px) {
+  .lab-panorama__controls {
+    top: .6rem;
+    right: .6rem;
+    left: .6rem;
+  }
+
+  .lab-panorama__hint {
+    max-width: 70%;
+    font-size: .48rem;
+  }
+
+  .lab-panorama__caption {
+    right: .75rem;
+    bottom: .75rem;
+    left: .75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lab-panorama__canvas {
+    transition: none;
+  }
+}

@@ -1,0 +1,806 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smartway Technologies | Practical Computer Training in Sathyamangalam</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'DM Sans', sans-serif; }
+    </style>
+<style id="learning-center-theme">
+  :root { color-scheme: light; --navy: #183A55; --ink: #172B3A; --muted: #526575; --teal: #147D72; --teal-dark: #0F625B; --mint: #EDF5F3; --gold: #D99B37; --paper: #F5F7F8; --line: #E1E8EC; }
+  body { min-height: 100vh; background: radial-gradient(ellipse at 8% 18%, rgba(20,125,114,.20) 0%, rgba(20,125,114,0) 42%), radial-gradient(ellipse at 94% 76%, rgba(217,155,55,.22) 0%, rgba(217,155,55,0) 43%), linear-gradient(125deg, #E5F1ED 0%, #F2F6F1 48%, #F9EED9 100%) fixed !important; color: var(--ink) !important; font-family: 'DM Sans', sans-serif; }
+  h1, h2, h3, h4 { font-family: 'Manrope', sans-serif; letter-spacing: -.02em; }
+  .bg-slate-50 { background-color: var(--paper) !important; }
+  .bg-white { background-color: #FFFFFF !important; }
+  body > section.bg-white, body > main > section.bg-white { background-color: transparent !important; }
+  .bg-slate-900 { background-color: var(--navy) !important; }
+  .text-slate-900 { color: var(--ink) !important; }
+  .text-slate-800 { color: #293D4D !important; }
+  .text-slate-700, .text-slate-600 { color: var(--muted) !important; }
+  .text-slate-500 { color: #71818D !important; }
+  .border-slate-200, .border-slate-300 { border-color: var(--line) !important; }
+  .bg-blue-600 { background-color: var(--teal) !important; }
+  a.bg-blue-600, button.bg-blue-600 { background-color: var(--teal) !important; }
+  a.bg-blue-600:hover, button.bg-blue-600:hover, .hover\:bg-blue-500:hover, .hover\:bg-blue-600:hover, .hover\:bg-blue-700:hover { background-color: var(--teal-dark) !important; }
+  .bg-blue-50, .bg-blue-100, .bg-blue-50\/40, .bg-blue-50\/30, .bg-blue-100\/80 { background-color: var(--mint) !important; }
+  .text-blue-600, .text-blue-700, .text-blue-800 { color: var(--teal) !important; }
+  .text-blue-300, .text-blue-400 { color: #CFE8E2 !important; }
+  .border-blue-600 { border-color: var(--teal) !important; }
+  .border-blue-100, .border-blue-200 { border-color: #C9DFDA !important; }
+  .hover\:text-blue-600:hover { color: var(--teal-dark) !important; }
+  .selection\:bg-blue-600::selection { background: var(--teal) !important; }
+  header[class~="bg-white/95"] { background-color: rgba(255,255,255,.96) !important; border-color: var(--line) !important; box-shadow: 0 3px 14px rgba(24,58,85,.05); }
+  header a[href="index.html"] > div:first-child { background-color: var(--teal) !important; }
+  header .text-slate-900 { color: var(--ink) !important; }
+  header .text-slate-500, header .text-slate-600 { color: var(--muted) !important; }
+  header nav a { color: var(--muted) !important; }
+  header nav a.text-blue-600 { color: var(--teal) !important; }
+  header #mobile-menu, header #mobile-site-nav { background-color: #FFFFFF !important; border-color: var(--line) !important; }
+  header #mobile-menu a, header #mobile-site-nav a { color: var(--ink) !important; }
+  header #mobile-menu a.text-blue-600, header #mobile-site-nav a.text-blue-600 { color: var(--teal) !important; }
+  header button[aria-label*="navigation"] { color: var(--navy) !important; }
+  footer.bg-white { background-color: var(--navy) !important; border-color: var(--navy) !important; }
+  footer, footer p, footer a, footer .text-slate-500, footer .text-slate-600, footer .text-slate-700 { color: #DDE7EC !important; }
+  footer .text-slate-900 { color: #FFFFFF !important; }
+  footer a:hover { color: #F2C778 !important; }
+  .filter-btn.bg-slate-900, #courses button[aria-pressed="true"] { background-color: var(--teal) !important; color: #FFFFFF !important; }
+  [class~="absolute"][class~="bg-blue-600"] { background-color: var(--gold) !important; }
+  [class~="bg-blue-600/30"] { background-color: rgba(20,125,114,.14) !important; }
+  .learning-hero { position: relative; overflow: hidden; background-image: linear-gradient(125deg, rgba(218,239,231,.92) 0%, rgba(245,247,239,.94) 52%, rgba(249,235,208,.84) 100%) !important; }
+  .learning-hero::before { content: ""; position: absolute; width: 22rem; height: 22rem; border-radius: 50%; right: -8rem; top: -10rem; background: radial-gradient(circle, rgba(20,125,114,.12), rgba(20,125,114,0) 70%); pointer-events: none; }
+  .learning-visual { background: linear-gradient(145deg, #183A55, #102B40) !important; }
+  .interactive-card { position: relative; isolation: isolate; transition: transform .24s cubic-bezier(.2,.7,.2,1), box-shadow .24s ease, border-color .24s ease; }
+  .interactive-card::before { content: ""; position: absolute; inset: 16px auto 16px 0; width: 3px; border-radius: 0 4px 4px 0; background: var(--teal); opacity: 0; transform: scaleY(.35); transition: transform .24s ease, opacity .24s ease; pointer-events: none; }
+  .interactive-card:hover, .interactive-card:focus-within { transform: translateY(-5px); box-shadow: 0 16px 32px rgba(24,58,85,.12); border-color: #9CC8C0 !important; }
+  .interactive-card:hover::before, .interactive-card:focus-within::before { opacity: 1; transform: scaleY(1); }
+  .card-action-arrow { display: inline-block; transition: transform .2s ease; }
+  .interactive-card:hover .card-action-arrow, .interactive-card:focus-within .card-action-arrow { transform: translateX(4px); }
+  @media (prefers-reduced-motion: reduce) { .interactive-card, .interactive-card::before, .card-action-arrow { transition: none; } .interactive-card:hover, .interactive-card:focus-within { transform: none; } }
+  .audience-choice { transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+  .audience-choice:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(24,58,85,.10); border-color: #9CC8C0 !important; }
+  a, button, input, select { -webkit-tap-highlight-color: transparent; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--gold) !important; outline-offset: 3px; }
+  input, select { background-color: #FFFFFF; }
+  ::selection { background: var(--teal); color: #FFFFFF; }
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  header { transition: box-shadow .25s ease, background-color .25s ease; }
+  body.page-scrolled header { box-shadow: 0 8px 24px rgba(24,58,85,.10) !important; }
+  header nav a { position: relative; }
+  header nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -5px; height: 2px; border-radius: 2px; background: var(--teal); transform: scaleX(0); transform-origin: left; transition: transform .2s ease; }
+  header nav a:hover::after, header nav a:focus-visible::after { transform: scaleX(1); }
+  a[class*="rounded-xl"], button[class*="rounded-xl"] { transition: transform .18s ease, filter .18s ease, box-shadow .18s ease; }
+  a[class*="rounded-xl"]:hover, button[class*="rounded-xl"]:hover { transform: translateY(-1px); filter: brightness(1.035); }
+  a[class*="rounded-xl"]:active, button[class*="rounded-xl"]:active { transform: scale(.985); }
+  .scroll-progress { position: fixed; inset: 0 0 auto; z-index: 60; height: 3px; transform: scaleX(0); transform-origin: left center; background: linear-gradient(90deg, var(--teal), var(--gold)); pointer-events: none; }
+  html.scroll-effects .scroll-reveal { opacity: 0; transform: translateY(18px); transition: opacity .55s ease, transform .55s cubic-bezier(.2,.7,.2,1); transition-delay: var(--scroll-delay, 0ms); }
+  html.scroll-effects .scroll-reveal.is-visible { opacity: 1; transform: translateY(0); }
+  html.scroll-effects .interactive-card.scroll-reveal.is-visible:hover, html.scroll-effects .interactive-card.scroll-reveal.is-visible:focus-within { transform: translateY(-5px); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } header, header nav a::after, a[class*="rounded-xl"], button[class*="rounded-xl"], html.scroll-effects .scroll-reveal { transition: none; } a[class*="rounded-xl"]:hover, button[class*="rounded-xl"]:hover, a[class*="rounded-xl"]:active, button[class*="rounded-xl"]:active { transform: none; } }
+  .hero-title { position: relative; }
+  .hero-title__motif { position: absolute; top: -1.45rem; left: 0; display: flex; align-items: center; gap: .45rem; height: .7rem; }
+  .hero-title__mark { display: block; width: .55rem; height: .55rem; border: 1.5px solid var(--teal); border-radius: 2px; opacity: .68; }
+  .hero-title__mark:first-child { border-radius: 50%; --scatter-x: -1rem; }
+  .hero-title__mark:nth-child(2) { width: 0; height: 0; border: 0; border-right: .34rem solid transparent; border-bottom: .62rem solid var(--gold); border-left: .34rem solid transparent; --scatter-x: 0; }
+  .hero-title__mark:last-child { border-color: var(--gold); --scatter-x: 1rem; }
+  .hero-title__copy { display: block; }
+  .hero-title__word { display: inline-block; white-space: nowrap; }
+  .hero-title__word--accent { color: var(--teal); }
+  .hero-title__letter { display: inline-block; }
+  .hero-title__rule { display: block; width: 5.25rem; height: 3px; margin-top: .48em; border-radius: 999px; background: linear-gradient(90deg, var(--teal), var(--gold)); transform-origin: left center; }
+  .hero-title.is-animating .hero-title__mark { opacity: 0; animation: hero-mark-arrive 560ms cubic-bezier(.2,.7,.2,1) both; }
+  .hero-title.is-animating .hero-title__mark:nth-child(2) { animation-delay: 90ms; }
+  .hero-title.is-animating .hero-title__mark:nth-child(3) { animation-delay: 180ms; }
+  .hero-title.is-animating .hero-title__letter { opacity: 0; clip-path: inset(0 100% 0 0); filter: blur(2px); transform: translateY(.12em); animation: hero-letter-reveal 480ms cubic-bezier(.2,.7,.2,1) calc(360ms + var(--letter-index) * 28ms) both; }
+  .hero-title.is-animating .hero-title__word--accent { animation: hero-title-impact 700ms ease 1.55s both; }
+  .hero-title.is-animating .hero-title__rule { transform: scaleX(0); animation: hero-rule-draw 600ms cubic-bezier(.2,.7,.2,1) 1.65s both; }
+  @keyframes hero-mark-arrive {
+    0% { opacity: 0; transform: translate(var(--scatter-x), .55rem) rotate(-35deg) scale(.5); }
+    60% { opacity: .9; transform: translate(0, -.08rem) rotate(5deg) scale(1.12); }
+    100% { opacity: .68; transform: none; }
+  }
+  @keyframes hero-letter-reveal {
+    0% { opacity: 0; clip-path: inset(0 100% 0 0); filter: blur(2px); transform: translateY(.12em); }
+    100% { opacity: 1; clip-path: inset(0); filter: blur(0); transform: translateY(0); }
+  }
+  @keyframes hero-title-impact {
+    0%, 100% { text-shadow: none; }
+    45% { text-shadow: 0 0 0.5em rgba(217,155,55,.42); }
+  }
+  @keyframes hero-rule-draw {
+    to { transform: scaleX(1); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-title__mark, .hero-title__letter, .hero-title__word--accent, .hero-title__rule { opacity: 1 !important; clip-path: none !important; filter: none !important; transform: none !important; animation: none !important; }
+  }
+</style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-600 selection:text-white">
+
+  <!-- =========================================================
+       STICKY NAVIGATION BAR (CONNECTED TO ALL SUBPAGES)
+  ========================================================== -->
+  <header class="sticky top-0 z-40 h-16 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-full flex items-center justify-between">
+      <!-- Brand -->
+      
+        <div class="w-9 h-9 rounded-lg bg-blue-600 text-white font-extrabold flex items-center justify-center text-lg shadow-sm group-hover:bg-blue-700 transition"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V11m0 4c-4 0-7-3-7-8 5 0 8 3 8 7m-1-1c0-4 3-7 8-7 0 5-3 8-7 8"/></svg></div>
+        <div class="leading-tight">
+          <span class="block font-bold text-slate-900 tracking-tight text-base">Smartway Technologies</span>
+          <span class="block text-[11px] font-medium text-slate-500">Sathyamangalam • Practical Lab</span>
+        </div>
+      </a>
+
+      <!-- Desktop Center Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="courses.html" class="hover:text-blue-600 transition">Courses</a>
+        <a href="batches-fees.html" class="hover:text-blue-600 transition">Batches &amp; Fees</a>
+        <a href="our-lab.html" class="hover:text-blue-600 transition">Our Lab</a>
+      </nav>
+
+      <!-- Desktop Right CTA + Mobile Menu Button -->
+      <div class="flex items-center gap-3">
+        <a href="contact.html" class="hidden sm:inline-flex bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-4 py-2.5 rounded-lg shadow-sm transition">
+          Ask about a free demo
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-blue-300 cursor-pointer">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <nav id="mobile-menu" aria-label="Mobile navigation" class="hidden md:hidden bg-white border-b border-slate-200 px-4 py-4 space-y-3 shadow-lg">
+      <a href="index.html" class="block text-sm font-medium text-slate-700 hover:text-blue-600">Home</a>
+      <a href="courses.html" class="block text-sm font-medium text-slate-700 hover:text-blue-600">Courses</a>
+      <a href="batches-fees.html" class="block text-sm font-medium text-slate-700 hover:text-blue-600">Batches &amp; Fees</a>
+      <a href="our-lab.html" class="block text-sm font-medium text-slate-700 hover:text-blue-600">Our Lab</a>
+      <a href="contact.html" class="block text-sm font-semibold text-blue-600">Ask about a free demo →</a>
+    </nav>
+  </header>
+
+  <!-- =========================================================
+       SECTION 1: ACTION-FIRST HERO (AUDIENCE ROUTER)
+  ========================================================== -->
+  <section class="learning-hero bg-gradient-to-b from-blue-50/80 via-white to-slate-50 pt-12 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      
+      <!-- Left Copy (7 Cols) -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-100/80 text-blue-800 text-xs font-semibold tracking-wide">
+          <span class="w-2 h-2 rounded-full bg-blue-600"></span>
+          Computer classes in Sathyamangalam
+        </div>
+
+        <h1 id="hero-title" aria-label="Build useful computer skills, one step at a time." class="hero-title text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
+          <span class="hero-title__motif" aria-hidden="true"><span class="hero-title__mark"></span><span class="hero-title__mark"></span><span class="hero-title__mark"></span></span>
+          <span class="hero-title__copy" aria-hidden="true">Build useful computer skills, one step at a time.</span>
+          <span class="hero-title__rule" aria-hidden="true"></span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed">
+          Practise on a computer in our lab, with a trainer there to help when you need it. Choose a course and a class time that fits your week.
+        </p>
+
+        <!-- Audience Router Box -->
+        <div class="pt-2">
+          <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">
+            What would you like to learn?
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <button type="button" onclick="routeAudience('school')" class="audience-choice group w-full text-left p-4 rounded-2xl bg-white border border-slate-200 shadow-sm cursor-pointer">
+              <svg class="w-10 h-10 mx-auto mb-3 text-blue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 19.5A2.5 2.5 0 0 1 5.5 17H21M5.5 2H21v20H5.5A2.5 2.5 0 0 1 3 19.5v-15A2.5 2.5 0 0 1 5.5 2Z"/><path d="M8 7h9M8 11h7m-7 4h4"/></svg>
+              <span class="block text-center font-bold text-slate-900">For school learners</span>
+              <span class="block text-center text-sm text-slate-600 mt-1">Learn computer basics, office tools, or try writing your first program.</span>
+              <span class="flex items-center justify-center gap-2 mt-3 text-sm font-semibold text-blue-600">See courses for school students <span aria-hidden="true">→</span></span>
+            </button>
+            <button type="button" onclick="routeAudience('college')" class="audience-choice group w-full text-left p-4 rounded-2xl bg-white border border-slate-200 shadow-sm cursor-pointer">
+              <svg class="w-10 h-10 mx-auto mb-3 text-blue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4m-5-9 3-3 2 2 4-4"/></svg>
+              <span class="block text-center font-bold text-slate-900">For college &amp; career</span>
+              <span class="block text-center text-sm text-slate-600 mt-1">Pick up a skill for college, work, or a project of your own.</span>
+              <span class="flex items-center justify-center gap-2 mt-3 text-sm font-semibold text-blue-600">See courses for adults <span aria-hidden="true">→</span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Visual Card (5 Cols) -->
+      <div class="lg:col-span-5">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-lg p-5 sm:p-6 space-y-5">
+          <div class="learning-visual aspect-[4/3] rounded-xl relative overflow-hidden flex flex-col justify-between p-5 text-white">
+            <svg class="absolute inset-0 w-full h-full opacity-55" viewBox="0 0 600 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <path d="M0 250 115 130l72 83 95-120 114 147 82-91 122 126v175H0Z" fill="#55775a"/>
+              <path d="m0 293 105-73 90 82 115-105 104 93 91-60 95 76v159H0Z" fill="#355b43"/>
+              <path d="M260 450c54-77 24-108 79-153 32-27 58-32 94-82" fill="none" stroke="#d7b77a" stroke-width="9" stroke-linecap="round"/>
+              <path d="M42 270v-54m-22 54 22-40 22 40m-22-21-15 21m15-21 15 21m459-12v-66m-27 66 27-48 27 48m-27-25-18 25m18-25 18 25" fill="none" stroke="#d8e4d2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="488" cy="75" r="28" fill="#e3c98f" opacity=".85"/>
+            </svg>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-2.5 py-1 rounded-md">
+                A computer for each learner
+              </span>
+              <a href="our-lab.html" class="text-xs text-blue-300 hover:underline">See the lab →</a>
+            </div>
+            <div class="space-y-1.5">
+              <p class="text-sm font-medium text-slate-200">A place to practise and ask questions.</p>
+              <p class="text-lg font-bold leading-snug">Work at your own computer. Ask for help whenever you need it.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-3 text-center pt-1">
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-100">
+              <span class="block text-lg font-extrabold text-slate-900">1:1</span>
+              <span class="text-xs text-slate-500">Computer per learner</span>
+            </div>
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-100">
+              <span class="block text-lg font-extrabold text-slate-900">8+</span>
+              <span class="text-xs text-slate-500">Courses to choose from</span>
+            </div>
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-100">
+              <span class="block text-lg font-extrabold text-slate-900">₹1,999</span>
+              <span class="text-xs text-slate-500">Courses from</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 2: FILTERABLE COURSE PREVIEW GRID
+  ========================================================== -->
+  <section id="courses" class="py-16 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6 scroll-mt-16">
+    <div class="text-center max-w-2xl mx-auto space-y-3 mb-10">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Find a course to get started</h2>
+      <p class="text-sm sm:text-base text-slate-600">Choose a course to see what you’ll learn. You can also browse all eight courses for more details.</p>
+    </div>
+
+    <!-- Segmented Audience Toggle -->
+    <div class="flex justify-center mb-10">
+      <div class="inline-flex p-1.5 rounded-xl bg-slate-200/80 border border-slate-200" role="group" aria-label="Choose courses for">
+        <button id="tab-college" type="button" onclick="switchTab('college')" aria-pressed="true" aria-controls="course-grid" class="px-4 sm:px-6 py-2.5 rounded-lg text-xs sm:text-sm font-semibold bg-white text-slate-900 shadow-sm transition cursor-pointer">
+          College &amp; Adult Courses
+        </button>
+        <button id="tab-school" type="button" onclick="switchTab('school')" aria-pressed="false" aria-controls="course-grid" class="px-4 sm:px-6 py-2.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 transition cursor-pointer">
+          School Courses (Class 5–12)
+        </button>
+      </div>
+    </div>
+
+    <!-- Dynamic Course Grid Container -->
+    <div id="course-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+    <!-- Link to Full Catalog Subpage -->
+    <div class="text-center mt-10">
+      <a href="courses.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white hover:bg-slate-100 text-slate-900 font-semibold text-sm border border-slate-300 shadow-xs transition">
+        <span>See all 8 courses</span>
+        <span>→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 3: HOW SMARTWAY WORKS & FEE TIERS
+  ========================================================== -->
+  <section id="batches-fees" class="py-16 sm:py-20 bg-white border-y border-slate-200 scroll-mt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-16">
+
+      <!-- Part A: 3-Step Lab Method -->
+      <div>
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">What a class is like</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2.5">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-blue-600 text-white font-bold text-sm">1</span>
+            <h3 class="text-lg font-bold text-slate-900">Choose a class time</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Morning, afternoon, evening, and weekend timings are listed on our batches page.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2.5">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-blue-600 text-white font-bold text-sm">2</span>
+            <h3 class="text-lg font-bold text-slate-900">Practise in the lab</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Use a lab computer during class and work through the lessons yourself.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2.5">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-blue-600 text-white font-bold text-sm">3</span>
+            <h3 class="text-lg font-bold text-slate-900">Put your learning to use</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Work through practical exercises and a course project. A completion certificate is provided when you finish.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Part B: Transparent Fee Packages (Linked to contact.html) -->
+      <div>
+        <div class="text-center max-w-2xl mx-auto mb-10 space-y-2">
+          <h3 class="text-2xl font-extrabold text-slate-900 tracking-tight">Course fees</h3>
+          <p class="text-sm text-slate-600">
+            See course timings and payment options on the batches page. <a href="batches-fees.html" class="text-blue-600 font-semibold hover:underline">View timings and payment options →</a>
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <!-- Tier 1: Starter -->
+          <div class="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="text-base font-bold text-slate-900">Starter</span>
+                <span class="text-xs font-medium text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md">30–45 Days</span>
+              </div>
+              <div class="flex items-baseline gap-1">
+                <span class="text-3xl font-extrabold text-slate-900">₹1,999</span>
+                <span class="text-xs text-slate-500">/ complete course</span>
+              </div>
+              <ul class="space-y-2.5 pt-3 border-t border-slate-100 text-sm text-slate-600">
+                <li class="flex items-start gap-2"><span class="text-blue-600 font-bold">✓</span> One course: MS Office, typing, or Tally</li>
+                <li class="flex items-start gap-2"><span class="text-blue-600 font-bold">✓</span> Use a computer in the lab during class</li>
+                <li class="flex items-start gap-2"><span class="text-blue-600 font-bold">✓</span> Completion certificate</li>
+              </ul>
+            </div>
+            <a href="contact.html?course=Starter%20Package%20(%E2%82%B91%2C999)" class="mt-8 block text-center w-full py-3 px-4 rounded-xl border border-slate-300 hover:bg-slate-50 text-slate-900 font-semibold text-sm transition">
+              Select Starter
+            </a>
+          </div>
+
+          <!-- Tier 2: Growth (Highlighted) -->
+          <div class="rounded-2xl border-2 border-blue-600 bg-blue-50/30 p-6 sm:p-8 flex flex-col justify-between relative shadow-md">
+            <span class="absolute -top-3 right-6 bg-blue-600 text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+              Two-month option
+            </span>
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="text-base font-bold text-slate-900">Growth</span>
+                <span class="text-xs font-medium text-blue-700 bg-blue-100 px-2.5 py-1 rounded-md">2 Months</span>
+              </div>
+              <div class="flex items-baseline gap-1">
+                <span class="text-3xl font-extrabold text-slate-900">₹4,999</span>
+                <span class="text-xs text-slate-500">/ complete track</span>
+              </div>
+              <ul class="space-y-2.5 pt-3 border-t border-blue-100 text-sm text-slate-700">
+                <li class="flex items-start gap-2"><span class="text-blue-600 font-bold">✓</span> Two core courses or one intermediate course</li>
+                <li class="flex items-start gap-2"><span class="text-blue-600 font-bold">✓</span> Practical exercises and projects</li>
+                <li class="flex items-start gap-2"><span class="text-blue-600 font-bold">✓</span> Option to pay in two instalments</li>
+              </ul>
+            </div>
+            <a href="contact.html?course=Growth%20Package%20(%E2%82%B94%2C999)" class="mt-8 block text-center w-full py-3 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm shadow-sm transition">
+              Select Growth
+            </a>
+          </div>
+
+          <!-- Tier 3: Career Pro -->
+          <div class="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="text-base font-bold text-slate-900">Career Pro</span>
+                <span class="text-xs font-medium text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md">4 Months</span>
+              </div>
+              <div class="flex items-baseline gap-1">
+                <span class="text-3xl font-extrabold text-slate-900">₹8,999</span>
+                <span class="text-xs text-slate-500">/ complete track</span>
+              </div>
+              <ul class="space-y-2.5 pt-3 border-t border-slate-100 text-sm text-slate-600">
+                <li class="flex items-start gap-2"><span class="text-blue-600 font-bold">✓</span> Full Stack (MERN) or AI course</li>
+                <li class="flex items-start gap-2"><span class="text-blue-600 font-bold">✓</span> A final project to practise your skills</li>
+                <li class="flex items-start gap-2"><span class="text-blue-600 font-bold">✓</span> Help preparing your résumé and for interviews</li>
+              </ul>
+            </div>
+            <a href="contact.html?course=Career%20Pro%20Package%20(%E2%82%B98%2C999)" class="mt-8 block text-center w-full py-3 px-4 rounded-xl border border-slate-300 hover:bg-slate-50 text-slate-900 font-semibold text-sm transition">
+              Select Career Pro
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 4: LOCAL PROOF, QUICK FAQ & FINAL CTA
+  ========================================================== -->
+  <section class="py-16 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6 space-y-16">
+    
+        <!-- Learning at a glance -->
+    <div class="rounded-2xl bg-white border border-slate-200 p-6 sm:p-8">
+      <div class="max-w-2xl mx-auto text-center space-y-2 mb-6">
+        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">Come and see the lab for yourself</h2>
+        <p class="text-sm text-slate-600">You’re welcome to visit and ask questions before choosing a course.</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
+        <div class="p-4 rounded-xl bg-slate-50"><svg class="w-8 h-8 mx-auto mb-3 text-blue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4m-5-9 3-3 2 2 4-4"/></svg><p class="font-bold text-slate-900">A computer to use</p><p class="text-sm text-slate-600 mt-1">Use a lab computer during your class.</p></div>
+        <div class="p-4 rounded-xl bg-slate-50"><svg class="w-8 h-8 mx-auto mb-3 text-blue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s-8-4.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.5-8 11-8 11Z"/><path d="M8 12h3l1.2-2.4L14 15l1.2-3H18"/></svg><p class="font-bold text-slate-900">Help when you need it</p><p class="text-sm text-slate-600 mt-1">A trainer is nearby when you have a question.</p></div>
+        <div class="p-4 rounded-xl bg-slate-50"><svg class="w-8 h-8 mx-auto mb-3 text-blue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="m9 10 2 2 4-4"/></svg><p class="font-bold text-slate-900">See the lab first</p><p class="text-sm text-slate-600 mt-1">Ask us about a free 30-minute demo.</p></div>
+      </div>
+    </div>
+
+    <!-- Compact FAQ Accordion (Top 4 Questions) -->
+    <div class="max-w-3xl mx-auto">
+      <h3 class="text-xl font-extrabold text-slate-900 text-center mb-6">A few things you may be wondering</h3>
+      <div class="divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white overflow-hidden">
+        
+        <div class="faq-item">
+          <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-semibold text-sm sm:text-base text-slate-900 hover:bg-slate-50 cursor-pointer">
+            <span>Do I need to bring my own laptop?</span>
+            <span class="faq-icon text-blue-600 font-bold text-lg">+</span>
+          </button>
+          <div class="faq-answer hidden px-6 pb-4 text-sm text-slate-600">
+            No. You can use a computer in the lab during class.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-semibold text-sm sm:text-base text-slate-900 hover:bg-slate-50 cursor-pointer">
+            <span>Can I switch my batch timing if exams start?</span>
+            <span class="faq-icon text-blue-600 font-bold text-lg">+</span>
+          </button>
+          <div class="faq-answer hidden px-6 pb-4 text-sm text-slate-600">
+            Let us know what timing you need and we’ll tell you which batch options are available.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-semibold text-sm sm:text-base text-slate-900 hover:bg-slate-50 cursor-pointer">
+            <span>Can I pay the course fee in instalments?</span>
+            <span class="faq-icon text-blue-600 font-bold text-lg">+</span>
+          </button>
+          <div class="faq-answer hidden px-6 pb-4 text-sm text-slate-600">
+            Yes. Growth and Career Pro can be paid in two instalments. Contact us to confirm the payment dates.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-semibold text-sm sm:text-base text-slate-900 hover:bg-slate-50 cursor-pointer">
+            <span>Will I get a certificate after finishing?</span>
+            <span class="faq-icon text-blue-600 font-bold text-lg">+</span>
+          </button>
+          <div class="faq-answer hidden px-6 pb-4 text-sm text-slate-600">
+            Yes. Students who complete the course receive a Smartway Technologies completion certificate.
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Final Conversion Banner -->
+      <div class="rounded-3xl bg-slate-900 text-white p-8 sm:p-12 text-center space-y-5 shadow-xl">
+      <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Want help choosing a course?</h2>
+      <p class="text-sm sm:text-base text-slate-300 max-w-xl mx-auto">
+        Visit us in Sathyamangalam, or send a message and we’ll help you find a course to start with. Ask about the free 30-minute demo.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-3.5 pt-2">
+        <a href="contact.html" class="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-6 py-3.5 rounded-xl transition">
+          Ask about a free demo
+        </a>
+        <a href="https://wa.me/918148786537" target="_blank" rel="noopener" class="bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3.5 rounded-xl border border-white/15 transition">
+          Message us on WhatsApp
+        </a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- =========================================================
+       FOOTER WITH SUBPAGE LINKS & LOCATION
+  ========================================================== -->
+  <footer class="bg-white border-t border-slate-200 py-10 text-sm text-slate-600">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div class="space-y-1">
+        <p class="font-bold text-slate-900 text-base">Smartway Technologies • Sathyamangalam</p>
+        <p class="text-xs text-slate-500">Mon–Sat: 9:00 AM – 8:00 PM • +91 81487 86537 / +91 91593 99145</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-5 text-xs font-semibold text-slate-700">
+        <a href="courses.html" class="hover:text-blue-600">Courses</a>
+        <a href="batches-fees.html" class="hover:text-blue-600">Batches &amp; Fees</a>
+        <a href="our-lab.html" class="hover:text-blue-600">Our Lab</a>
+        <a href="contact.html" class="hover:text-blue-600">Contact &amp; Map</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       QUICK SYLLABUS DRAWER (LINKS TO FULL SYLLABUS & BOOKING)
+  ========================================================== -->
+  <div id="syllabus-drawer" class="fixed inset-0 z-50 hidden" aria-hidden="true">
+    <div onclick="closeSyllabusDrawer()" class="fixed inset-0 bg-slate-900/50 backdrop-blur-xs transition-opacity"></div>
+    
+    <div class="fixed inset-y-0 right-0 max-w-md w-full bg-white shadow-2xl border-l border-slate-200 flex flex-col justify-between overflow-y-auto">
+      <div class="p-6 space-y-6">
+        <div class="flex items-start justify-between gap-4 border-b border-slate-100 pb-4">
+          <div>
+            <span id="drawer-category" class="text-xs font-bold uppercase tracking-wider text-blue-600">Category</span>
+            <h3 id="drawer-title" class="text-xl font-extrabold text-slate-900 mt-1">Course Title</h3>
+          </div>
+          <button onclick="closeSyllabusDrawer()" aria-label="Close Syllabus" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 cursor-pointer">
+            ✕
+          </button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200/70 text-sm">
+          <div>
+            <span class="block text-xs text-slate-500">Duration</span>
+            <span id="drawer-duration" class="font-bold text-slate-900">4 Months</span>
+          </div>
+          <div>
+            <span class="block text-xs text-slate-500">Course Fee</span>
+            <span id="drawer-fee" class="font-bold text-blue-600">₹8,999</span>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">What you’ll learn</h4>
+          <ul id="drawer-modules" class="space-y-2.5 text-sm text-slate-700"></ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Class times</h4>
+          <p class="text-xs text-slate-600 bg-blue-50/70 border border-blue-100 rounded-lg p-3">
+            Morning (7:00 AM – 11:30 AM) • Afternoon (2:00 PM – 6:30 PM) • Evening (7:00 PM – 8:30 PM) • Weekend Batches
+          </p>
+        </div>
+      </div>
+
+      <!-- Sticky Bottom Drawer Actions (Connected to Subpages) -->
+      <div class="p-5 border-t border-slate-200 bg-slate-50 space-y-2.5">
+        <a id="drawer-book-link" href="contact.html" class="hidden sm:inline-flex block text-center w-full py-3.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm shadow-sm transition">
+          Ask about this course
+        </a>
+        <a id="drawer-detail-link" href="course-detail.html" class="block text-center w-full py-2.5 px-4 rounded-xl border border-slate-300 hover:bg-white text-slate-800 font-semibold text-xs transition">
+          See the full course outline →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       INTERACTIVE LOGIC (CONNECTED TO SUBPAGE URLS)
+  ========================================================== -->
+  <script>
+    const coursesData = {
+      college: [
+        {
+          id: "mern",
+          title: "Full Stack Web Development (MERN)",
+          duration: "4 Months • 1.5 hours a day",
+          fee: "From ₹8,999",
+          summary: "Learn how to make a website, connect it to a database, and build a full-stack project.",
+          modules: [
+            "Weeks 1–3: HTML, Tailwind CSS, and JavaScript for page layouts",
+            "Weeks 4–7: Build interactive pages with React",
+            "Weeks 8–12: Add a server and database with Node.js, Express, and MongoDB",
+            "Weeks 13–16: Bring the pieces together in a final project"
+          ]
+        },
+        {
+          id: "python-ai",
+          title: "Python & Generative AI Foundations",
+          duration: "2 Months • 1 hour a day",
+          fee: "From ₹4,999",
+          summary: "Start with Python, try simple data tasks, and get an introduction to generative AI tools.",
+          modules: [
+            "Weeks 1–3: Python basics, problem solving, and working with files",
+            "Weeks 4–6: Work with data and learn how APIs connect applications",
+            "Weeks 7–8: Try a small project using an AI tool"
+          ]
+        },
+        {
+          id: "excel-tally",
+          title: "Advanced Excel, MS Office & Tally Prime",
+          duration: "45 Days • Ask about class times",
+          fee: "From ₹1,999",
+          summary: "Practise Word and PowerPoint, learn useful Excel tools, and work through basic GST entries in Tally Prime.",
+          modules: [
+            "Weeks 1–2: Create documents in Word and presentations in PowerPoint",
+            "Weeks 3–4: Use Excel lookups, Pivot Tables, and charts",
+            "Weeks 5–6: Practise billing and basic GST entries in Tally Prime"
+          ]
+        }
+      ],
+      school: [
+        {
+          id: "school-basics",
+          title: "Computer Basics, MS Office & Touch Typing",
+          duration: "30 Days • Ask about class times",
+          fee: "From ₹1,999",
+          summary: "Get comfortable using a computer, practise typing, and make documents and presentations for school.",
+          modules: [
+            "Week 1: Use Windows, browse safely, and practise typing",
+            "Week 2: Make a neat school report in Word",
+            "Week 3: Create a presentation in PowerPoint",
+            "Week 4: Try simple formulas and charts in Excel"
+          ]
+        },
+        {
+          id: "school-python",
+          title: "Python and Coding Basics for School Students",
+          duration: "45 Days • Ask about class times",
+          fee: "From ₹2,999",
+          summary: "Use simple puzzles and Python exercises to learn how to break a problem into steps.",
+          modules: [
+            "Weeks 1–2: Solve puzzles and map out steps with flowcharts",
+            "Weeks 3–4: Try Python basics and draw with Turtle",
+            "Weeks 5–6: Make a small quiz game"
+          ]
+        }
+      ]
+    };
+
+    function renderCourses(category) {
+      const grid = document.getElementById('course-grid');
+      const list = coursesData[category];
+      grid.innerHTML = list.map((course, index) => `
+        <div class="interactive-card group rounded-2xl bg-white border border-slate-200 p-6 flex flex-col justify-between hover:border-blue-300 hover:shadow-md transition">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between text-xs font-medium text-slate-500">
+              <span>${course.duration}</span>
+              <span class="font-bold text-blue-600 bg-blue-50 px-2.5 py-1 rounded-md">${course.fee}</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 leading-snug">${course.title}</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">${course.summary}</p>
+          </div>
+          <div class="mt-6 flex flex-col gap-2">
+            <a href="course-detail.html?course=${course.id}" class="block text-center w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-blue-600 text-white font-semibold text-sm transition">
+              See course details <span class="card-action-arrow" aria-hidden="true">→</span>
+            </a>
+            <button onclick="openSyllabusDrawer('${category}', ${index})" class="w-full py-2 px-4 rounded-xl text-xs font-semibold text-slate-600 hover:text-blue-600 hover:bg-slate-50 transition cursor-pointer">
+              Quick look
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function switchTab(category) {
+      const tabCollege = document.getElementById('tab-college');
+      const tabSchool = document.getElementById('tab-school');
+
+      if (category === 'college') {
+        tabCollege.setAttribute('aria-pressed', 'true');
+        tabSchool.setAttribute('aria-pressed', 'false');
+        tabCollege.className = "px-4 sm:px-6 py-2.5 rounded-lg text-xs sm:text-sm font-semibold bg-white text-slate-900 shadow-sm transition cursor-pointer";
+        tabSchool.className = "px-4 sm:px-6 py-2.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 transition cursor-pointer";
+      } else {
+        tabSchool.setAttribute('aria-pressed', 'true');
+        tabCollege.setAttribute('aria-pressed', 'false');
+        tabSchool.className = "px-4 sm:px-6 py-2.5 rounded-lg text-xs sm:text-sm font-semibold bg-white text-slate-900 shadow-sm transition cursor-pointer";
+        tabCollege.className = "px-4 sm:px-6 py-2.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 transition cursor-pointer";
+      }
+      renderCourses(category);
+    }
+
+    function routeAudience(category) {
+      switchTab(category);
+      document.getElementById('courses').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function openSyllabusDrawer(category, index) {
+      const course = coursesData[category][index];
+      document.getElementById('drawer-category').textContent = category === 'college' ? 'College & adult courses' : 'School courses (Class 5–12)';
+      document.getElementById('drawer-title').textContent = course.title;
+      document.getElementById('drawer-duration').textContent = course.duration;
+      document.getElementById('drawer-fee').textContent = course.fee;
+      document.getElementById('drawer-modules').innerHTML = course.modules.map(m => `
+        <li class="flex items-start gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100">
+          <span class="text-blue-600 font-bold">•</span>
+          <span>${m}</span>
+        </li>
+      `).join('');
+
+      document.getElementById('drawer-book-link').href = `contact.html?course=${encodeURIComponent(course.title)}`;
+      document.getElementById('drawer-detail-link').href = `course-detail.html?course=${course.id}`;
+
+      document.getElementById('syllabus-drawer').classList.remove('hidden');
+    }
+
+    function closeSyllabusDrawer() {
+      document.getElementById('syllabus-drawer').classList.add('hidden');
+    }
+
+    function toggleFaq(btn) {
+      const answer = btn.nextElementSibling;
+      const icon = btn.querySelector('.faq-icon');
+      const isHidden = answer.classList.contains('hidden');
+      answer.classList.toggle('hidden');
+      icon.textContent = isHidden ? '−' : '+';
+    }
+
+    document.getElementById('mobile-menu-btn').addEventListener('click', (event) => {
+      const button = event.currentTarget;
+      const menu = document.getElementById('mobile-menu');
+      const open = button.getAttribute('aria-expanded') === 'true';
+      button.setAttribute('aria-expanded', String(!open));
+      button.setAttribute('aria-label', open ? 'Open navigation' : 'Close navigation');
+      menu.classList.toggle('hidden');
+    });
+
+    renderCourses('college');
+  </script>
+  <script>
+(() => {
+    const heroTitle = document.querySelector('#hero-title');
+    const heroCopy = heroTitle && heroTitle.querySelector('.hero-title__copy');
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (heroCopy && !prefersReducedMotion) {
+      const parts = heroCopy.textContent.match(/\S+|\s+/g) || [];
+      let letterIndex = 0;
+      heroCopy.textContent = '';
+      parts.forEach(part => {
+        if (/^\s+$/.test(part)) {
+          heroCopy.append(document.createTextNode(part));
+          return;
+        }
+
+        const word = document.createElement('span');
+        word.className = 'hero-title__word' + (part.toLowerCase().includes('step') ? ' hero-title__word--accent' : '');
+        Array.from(part).forEach(character => {
+          const letter = document.createElement('span');
+          letter.className = 'hero-title__letter';
+          letter.style.setProperty('--letter-index', letterIndex++);
+          letter.textContent = character;
+          word.appendChild(letter);
+        });
+        heroCopy.appendChild(word);
+      });
+
+      requestAnimationFrame(() => heroTitle.classList.add('is-animating'));
+    }
+
+  const progress = document.createElement('div');
+  progress.className = 'scroll-progress';
+  progress.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(progress);
+
+  let framePending = false;
+  const updateScrollUI = () => {
+    const scrollRange = document.documentElement.scrollHeight - window.innerHeight;
+    const progressRatio = scrollRange > 0 ? window.scrollY / scrollRange : 0;
+    progress.style.transform = 'scaleX(' + Math.min(1, Math.max(0, progressRatio)) + ')';
+    document.body.classList.toggle('page-scrolled', window.scrollY > 12);
+    framePending = false;
+  };
+  window.addEventListener('scroll', () => {
+    if (!framePending) {
+      window.requestAnimationFrame(updateScrollUI);
+      framePending = true;
+    }
+  }, { passive: true });
+  updateScrollUI();
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('scroll-effects');
+  const revealSelector = 'body > section, main > section, main > div, main > aside, footer, .interactive-card';
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
+  const observeRevealTargets = root => {
+    if (root.nodeType !== 1) return;
+    if (root.matches(revealSelector) && !root.classList.contains('scroll-reveal')) {
+      root.classList.add('scroll-reveal');
+      root.style.setProperty('--scroll-delay', (document.querySelectorAll('.scroll-reveal').length % 4) * 65 + 'ms');
+      revealObserver.observe(root);
+    }
+    root.querySelectorAll(revealSelector).forEach(target => {
+      if (!target.classList.contains('scroll-reveal')) {
+        target.classList.add('scroll-reveal');
+        target.style.setProperty('--scroll-delay', (document.querySelectorAll('.scroll-reveal').length % 4) * 65 + 'ms');
+        revealObserver.observe(target);
+      }
+    });
+  };
+  observeRevealTargets(document.body);
+  new MutationObserver(records => records.forEach(record => record.addedNodes.forEach(observeRevealTargets)))
+    .observe(document.body, { childList: true, subtree: true });
+})();
+  </script>
+</body>
+</html>

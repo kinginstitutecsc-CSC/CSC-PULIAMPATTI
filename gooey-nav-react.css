@@ -1,0 +1,46 @@
+.gooey-nav {
+  position: relative;
+  isolation: isolate;
+}
+
+.gooey-nav__effects {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: visible;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 180ms ease;
+}
+
+#desktop-navigation.is-nav-visible .gooey-nav__effects,
+html:not(.hero-entrance-pending) #desktop-navigation .gooey-nav__effects {
+  opacity: 1;
+}
+
+.gooey-nav__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#desktop-navigation .hero-nav-item {
+  position: relative;
+  z-index: 1;
+}
+
+#desktop-navigation:not(.gooey-nav-ready) .hero-nav-item[aria-current] {
+  color: #fbe8d8;
+  background: #a94f1f;
+}
+
+#desktop-navigation.gooey-nav-ready .hero-nav-item[aria-current] {
+  color: #fbe8d8 !important;
+  background: transparent !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gooey-nav__effects {
+    transition: none;
+  }
+}

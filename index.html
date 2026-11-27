@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+
+<html class="hero-entrance-pending branch-head-motion-pending" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script>
+  (() => {
+    const sessionKey = 'csc-home-hero-entrance-played';
+    const navigationEntry = performance.getEntriesByType('navigation')[0];
+    const isReload = navigationEntry
+      ? navigationEntry.type === 'reload'
+      : performance.navigation && performance.navigation.type === 1;
+    const isExternalEntry = document.referrer && new URL(document.referrer).origin !== location.origin;
+    try {
+      if (isReload || isExternalEntry || sessionStorage.getItem(sessionKey) !== 'true') {
+        sessionStorage.setItem(sessionKey, 'true');
+      } else {
+        document.documentElement.classList.remove('hero-entrance-pending');
+      }
+    } catch (error) {
+      console.warn('Could not save the homepage hero animation session state.', error);
+    }
+  })();
+</script>
+<meta content="web_standard" name="shell-type"/>
+<title>CSC Computer Education, Puliampatti | Practical IT &amp; Accounting Courses</title>
+<meta name="description" content="Practical computer education in Puliampatti, Erode District. Learn Python, Data Analytics, Full Stack, TallyPrime &amp; MS Office with 1:1 lab PCs and flexible batches."/>
+<link rel="canonical" href="http://127.0.0.1:5501/EXAMPLE%20OF%20UI%20FROM%20GEMENI/index.html"/>
+<link rel="icon" type="image/webp" href="./logoCSC"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="CSC Computer Education, Puliampatti"/>
+<meta property="og:title" content="CSC Computer Education, Puliampatti | Practical IT &amp; Accounting Courses"/>
+<meta property="og:description" content="Practical computer education in Puliampatti, Erode District. 1:1 dedicated lab PCs, bilingual Tamil &amp; English instruction, and ISO 9001:2015 certified courses."/>
+<meta property="og:url" content="http://127.0.0.1:5501/EXAMPLE%20OF%20UI%20FROM%20GEMENI/index.html"/>
+<meta property="og:image" content="http://127.0.0.1:5501/EXAMPLE%20OF%20UI%20FROM%20GEMENI/habzar-full.webp"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="CSC Computer Education, Puliampatti | Practical IT &amp; Accounting Courses"/>
+<meta name="twitter:description" content="Practical computer education in Puliampatti, Erode District. 1:1 dedicated lab PCs, bilingual instruction, and ISO 9001:2015 certified IT &amp; accounting courses."/>
+<meta name="twitter:image" content="http://127.0.0.1:5501/EXAMPLE%20OF%20UI%20FROM%20GEMENI/habzar-full.webp"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["EducationalOrganization", "LocalBusiness"],
+      "@id": "http://127.0.0.1:5501/EXAMPLE%20OF%20UI%20FROM%20GEMENI/#organization",
+      "name": "CSC Computer Education, Puliampatti",
+      "description": "ISO 9001:2015 certified computer education centre in Puliampatti offering 19 practical IT, programming, data analytics, cybersecurity, office, and TallyPrime accounting courses with 1:1 dedicated lab PCs.",
+      "url": "http://127.0.0.1:5501/EXAMPLE%20OF%20UI%20FROM%20GEMENI/index.html",
+      "logo": "http://127.0.0.1:5501/EXAMPLE%20OF%20UI%20FROM%20GEMENI/logoCSC",
+      "telephone": "+91-90424-73352",
+      "email": "kinginstitutecsc@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "BALA GOKULAM COMPLEX, 170, Sathy Main Rd",
+        "addressLocality": "Puliampatti",
+        "addressRegion": "Tamil Nadu",
+        "postalCode": "638459",
+        "addressCountry": "IN"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "08:30",
+          "closes": "19:30"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "http://127.0.0.1:5501/EXAMPLE%20OF%20UI%20FROM%20GEMENI/#website",
+      "url": "http://127.0.0.1:5501/EXAMPLE%20OF%20UI%20FROM%20GEMENI/index.html",
+      "name": "CSC Computer Education, Puliampatti",
+      "publisher": {
+        "@id": "http://127.0.0.1:5501/EXAMPLE%20OF%20UI%20FROM%20GEMENI/#organization"
+      }
+    }
+  ]
+}
+</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="./dist/styles.css" rel="stylesheet"/>
+<link href="./site-react.bundle.css" rel="stylesheet"/>
+<link href="./site-navigation.css" rel="stylesheet"/>
+<link href="./index.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased overflow-x-hidden overflow-y-auto w-full max-w-full">
+<header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_10px_rgba(58,48,42,0.04)]">
+<div aria-hidden="true" class="reading-progress"><span id="reading-progress-bar"></span></div>
+<div class="relative h-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 flex items-center justify-between gap-3 sm:gap-6 lg:grid lg:grid-cols-[1fr_auto_1fr]">
+<div class="hero-reveal flex items-center gap-2.5 sm:gap-3 min-w-0 lg:justify-self-start">
+<img alt="CSC Computer Education logo" class="site-header__logo" fetchpriority="high" height="48" loading="eager" src="./logoCSC" width="120"/>
+<div class="flex flex-col min-w-0">
+<span class="font-headline text-base sm:text-lg font-bold tracking-tight text-on-surface leading-tight truncate">Computer Education</span>
+<span class="font-body text-[10px] tracking-widest uppercase text-secondary font-semibold truncate">Puliampatti Branch</span>
+</div>
+</div>
+<nav aria-label="Primary navigation" class="gooey-nav hidden lg:flex lg:justify-self-center items-center gap-1 rounded-full border border-white/50 bg-surface/60 px-2 py-1 backdrop-blur-2xl shadow-[inset_0_1px_1px_rgba(255,255,255,0.8),0_8px_24px_rgba(58,48,42,0.10)]" id="desktop-navigation">
+<span aria-hidden="true" class="gooey-nav__effects" id="gooey-nav-react-root"></span>
+<a aria-current="page" class="hero-nav-item font-medium text-xs sm:text-sm text-on-surface-variant hover:text-on-surface hover:bg-white/40 transition-all py-1 px-3 rounded-full" data-path="vision" href="#vision">Vision</a>
+<a class="hero-nav-item font-medium text-xs sm:text-sm text-on-surface-variant hover:text-on-surface hover:bg-white/40 transition-all py-1 px-3 rounded-full" data-path="impact" href="#impact">Impact</a>
+<a class="hero-nav-item font-medium text-xs sm:text-sm text-on-surface-variant hover:text-on-surface hover:bg-white/40 transition-all py-1 px-3 rounded-full" data-path="pathways" href="#pathways">Courses</a>
+<a class="hero-nav-item font-medium text-xs sm:text-sm text-on-surface-variant hover:text-on-surface hover:bg-white/40 transition-all py-1 px-3 rounded-full" data-path="lab-life" href="#lab-life">Lab view</a>
+<a class="hero-nav-item font-medium text-xs sm:text-sm text-on-surface-variant hover:text-on-surface hover:bg-white/40 transition-all py-1 px-3 rounded-full" data-path="location" href="#location">Locate us</a>
+</nav>
+<a class="hero-nav-item inline-flex shrink-0 items-center gap-1.5 sm:gap-2 rounded-full bg-primary px-2.5 sm:px-4 py-2 text-on-primary shadow-sm transition hover:bg-primary-container focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 lg:justify-self-end" href="#quick-booking" id="header-admissions-cta">
+<span aria-hidden="true" class="material-symbols-outlined text-lg admissions-cta-icon">event_available</span>
+<span class="flex flex-col leading-tight">
+<span class="text-[11px] sm:text-xs font-bold"><span class="sm:hidden">Ask us</span><span class="hidden sm:inline">Ask about admissions</span></span>
+<span class="hidden xl:block text-[9px] font-medium text-on-primary/80">Fill in the form or message us</span>
+</span>
+</a>
+<button aria-controls="mobile-navigation" aria-expanded="false" aria-label="Open navigation menu" class="hero-reveal lg:hidden shrink-0 inline-flex h-10 w-10 items-center justify-center rounded-full text-on-surface hover:bg-surface-container-high focus:outline-none focus:ring-2 focus:ring-primary" id="mobile-navigation-toggle" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-2xl leading-none">menu</span>
+</button>
+<nav aria-label="Mobile navigation" class="hidden lg:hidden absolute top-full left-0 right-0 z-50 bg-surface shadow-lg border-t border-outline-variant/30 px-4 py-3" id="mobile-navigation">
+<a class="block rounded-lg px-4 py-2.5 text-on-surface-variant hover:bg-surface-container-high text-sm" href="#vision">Vision</a>
+<a class="block rounded-lg px-4 py-2.5 text-on-surface-variant hover:bg-surface-container-high text-sm" href="#impact">Impact</a>
+<a class="block rounded-lg px-4 py-2.5 text-on-surface-variant hover:bg-surface-container-high text-sm" href="#pathways">Courses</a>
+<a class="block rounded-lg px-4 py-2.5 text-on-surface-variant hover:bg-surface-container-high text-sm" href="#lab-life">Lab view</a>
+<a class="block rounded-lg px-4 py-2.5 text-on-surface-variant hover:bg-surface-container-high text-sm" href="#location">Locate us</a>
+</nav>
+</div>
+</header>
+<main class="w-full max-w-full overflow-x-hidden pt-16 bg-surface">
+<div class="flex flex-col w-full">
+<!-- ==========================================
+             SECTION 1: VISIONARY HERO
+             ========================================== -->
+<section class="relative w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-12 pt-3 sm:pt-5 pb-6 sm:pb-10 overflow-hidden" data-hero-entrance id="vision">
+<div class="flex flex-col items-center text-center gap-1 sm:gap-1.5">
+
+<!-- Centered Headline -->
+<h1 class="hero-heading font-headline text-3xl sm:text-5xl xl:text-6xl font-light text-on-surface leading-[1.12] tracking-tight max-w-3xl pt-1 pb-1 sm:pb-2 break-words">
+            <span class="hero-title-word" style="--title-delay: 0ms">Where</span>
+            <span class="hero-title-word" style="--title-delay: 110ms">rural</span>
+            <span class="hero-title-word" style="--title-delay: 220ms">potential</span>
+            <span class="hero-title-word" style="--title-delay: 330ms">meets</span>
+            <span class="italic text-primary"><span class="hero-title-word" style="--title-delay: 500ms">digital</span>
+            <span class="hero-title-word" style="--title-delay: 610ms">mastery.</span></span>
+</h1>
+
+<!-- Centered Paragraph -->
+<p class="hero-reveal font-body text-sm sm:text-base text-secondary leading-relaxed max-w-xl pt-1 pb-2" data-hero-description>
+            Transforming genuine human ambition into industry-tested computing capability. Since 1986, equipping generations across Kongu Nadu with disciplined technical craftsmanship.
+</p>
+
+<!-- Credential Badges & Admissions under paragraph (all centered, not in side, not separate container) -->
+<div class="hero-reveal flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 pt-1 pb-3 max-w-3xl" data-hero-trust>
+  <div class="hero-trust-slot" data-hero-trust-slot>
+    <div data-hero-trust-badges>
+  <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container border border-outline-variant/40 text-[11px] sm:text-xs font-medium text-on-surface font-label">
+    <span class="material-symbols-outlined text-primary text-sm sm:text-base shrink-0">workspace_premium</span>
+    <span>ISO 9001:2015 Approved</span>
+  </div>
+  <div class="hero-trust-recognized inline-flex flex-wrap items-center justify-center gap-1.5 px-3 py-1 rounded-full bg-surface-container border border-outline-variant/40 text-[11px] sm:text-xs text-secondary font-label">
+    <span class="material-symbols-outlined text-primary text-sm sm:text-base shrink-0">verified</span>
+    <span class="font-semibold text-on-surface">Recognized Certification:</span>
+    <span>Valid for government &amp; private sectors</span>
+  </div>
+    </div>
+  </div>
+  <div class="hero-trust-government inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container border border-outline-variant/40 text-[11px] sm:text-xs font-medium text-on-surface font-label">
+    <span class="material-symbols-outlined text-primary text-sm sm:text-base shrink-0">tag</span>
+    <span class="font-semibold text-on-surface">Govt Code:</span>
+    <span class="font-bold text-primary">33411</span>
+  </div>
+  <div class="admissions-badge hero-trust-admissions inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container border border-outline-variant/40 text-xs font-medium text-on-surface font-label">
+    <span class="w-2 h-2 rounded-full bg-emerald-600 animate-pulse shrink-0"></span>
+    <span>Admissions Open for New Batches</span>
+  </div>
+</div>
+
+<!-- Centered Action Buttons -->
+<div class="hero-actions flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2.5 sm:gap-3 pt-1 w-full sm:w-auto max-w-xs sm:max-w-none">
+<a class="hero-reveal px-6 py-2.5 rounded-lg bg-primary text-on-primary font-semibold text-xs sm:text-sm tracking-wide shadow-sm hover:bg-primary-container hover:text-on-primary-container transition-all flex items-center justify-center gap-1.5" href="#lab-life">
+<span>Experience the Lab</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+<a class="hero-reveal px-6 py-2.5 rounded-lg bg-surface-container text-on-surface font-semibold text-xs sm:text-sm tracking-wide hover:bg-surface-container-high transition-colors flex items-center justify-center gap-1.5" href="#pathways">
+<span>Explore Pathways</span>
+<span class="material-symbols-outlined text-base text-secondary">north_east</span>
+</a>
+</div>
+
+<!-- Stripped Stat Bar (Centered with compact spacing) -->
+<div class="hero-reveal hero-stats pt-3.5 mt-2 grid grid-cols-3 gap-2 sm:gap-8 max-w-md w-full border-t border-outline-variant/30 text-center">
+<div class="hero-reveal flex flex-col items-center">
+<span class="font-headline text-xl sm:text-3xl text-on-surface font-medium">38+</span>
+<span class="text-[10px] sm:text-[11px] uppercase tracking-wider text-secondary mt-0.5 font-semibold">Years of Trust</span>
+</div>
+<div class="hero-reveal flex flex-col items-center">
+<span class="font-headline text-xl sm:text-3xl text-primary font-medium">1 : 1</span>
+<span class="text-[10px] sm:text-[11px] uppercase tracking-wider text-secondary mt-0.5 font-semibold">Dedicated PC</span>
+</div>
+<div class="hero-reveal flex flex-col items-center">
+<span class="font-headline text-xl sm:text-3xl text-on-surface font-medium">50L+</span>
+<span class="text-[10px] sm:text-[11px] uppercase tracking-wider text-secondary mt-0.5 font-semibold">Network Alumni</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Optional experiment (currently disabled): Kinetic Title Card -->
+<!-- <section class="title-card-section w-full py-16 sm:py-20 lg:py-24 overflow-hidden">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-12 flex flex-col gap-8 sm:gap-10">
+<div class="max-w-2xl mx-auto text-center flex flex-col items-center gap-3">
+<span class="text-xs font-semibold uppercase tracking-[.2em] text-primary-fixed font-label">A Study in Motion</span>
+<h2 class="font-headline text-3xl sm:text-4xl text-white font-light">From fragments to focus.</h2>
+<p class="text-sm text-white/65 leading-relaxed">A kinetic title-card experiment: simple forms scatter, then resolve into a statement about what practice can build.</p>
+</div>
+<div class="title-card-stage" data-kinetic-demo id="kinetic-title-stage">
+<div aria-hidden="true" class="geometry-seed">
+<span class="geometry-mark"></span>
+<span class="geometry-mark"></span>
+<span class="geometry-mark"></span>
+</div>
+<h3 aria-label="Skills take shape" class="kinetic-title">
+<span aria-hidden="true" class="kinetic-line">
+<span class="kinetic-letter" data-glyph="S">S</span><span class="kinetic-letter" data-glyph="K">K</span><span class="kinetic-letter" data-glyph="I">I</span><span class="kinetic-letter" data-glyph="L">L</span><span class="kinetic-letter" data-glyph="L">L</span><span class="kinetic-letter" data-glyph="S">S</span>
+</span>
+<span aria-hidden="true" class="kinetic-line">
+<span class="kinetic-letter" data-glyph="T">T</span><span class="kinetic-letter kinetic-letter-accent" data-glyph="A">A</span><span class="kinetic-letter" data-glyph="K">K</span><span class="kinetic-letter" data-glyph="E">E</span><span aria-hidden="true" class="kinetic-space"></span><span class="kinetic-letter" data-glyph="S">S</span><span class="kinetic-letter" data-glyph="H">H</span><span class="kinetic-letter kinetic-letter-accent" data-glyph="A">A</span><span class="kinetic-letter" data-glyph="P">P</span><span class="kinetic-letter" data-glyph="E">E</span>
+</span>
+</h3>
+<div aria-hidden="true" class="title-card-rule"></div>
+</div>
+<div class="flex justify-center">
+<button aria-controls="kinetic-title-stage" class="title-card-replay inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-xs font-semibold tracking-wide hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-primary" id="replay-title-animation" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-base">replay</span>
+Replay animation
+</button>
+</div>
+</div>
+</section> -->
+<!-- ==========================================
+             SECTION 2: CORE CREED & THREE PILLARS
+             ========================================== -->
+<section class="w-full bg-surface-container-low py-16 sm:py-20 lg:py-28 overflow-hidden" id="impact">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 flex flex-col gap-12 sm:gap-16 lg:gap-20">
+<!-- Editorial Quote -->
+<div class="max-w-4xl mx-auto text-center flex flex-col items-center gap-5 sm:gap-6">
+<span class="text-xs font-semibold uppercase tracking-widest text-primary font-label">The Core Creed</span>
+<blockquote class="core-creed font-headline text-2xl sm:text-4xl lg:text-5xl text-on-surface italic font-light leading-snug break-words" id="core-creed-quote">
+              <span class="quote-word" style="--quote-delay:40ms">“Quality</span>
+              <span class="quote-word" style="--quote-delay:100ms">computer</span>
+              <span class="quote-word" style="--quote-delay:160ms">education</span>
+              <span class="quote-word" style="--quote-delay:220ms">is</span>
+              <span class="quote-word" style="--quote-delay:280ms">not</span>
+              <span class="quote-word" style="--quote-delay:340ms">a</span>
+              <span class="quote-word" style="--quote-delay:400ms">privilege</span>
+              <span class="quote-word" style="--quote-delay:460ms">reserved</span>
+              <span class="quote-word" style="--quote-delay:520ms">for</span>
+              <span class="quote-word" style="--quote-delay:580ms">the</span>
+              <span class="quote-word" style="--quote-delay:640ms">metropolis</span>
+              <span class="quote-word" style="--quote-delay:700ms">—</span>
+              <span class="quote-word" style="--quote-delay:760ms">it</span>
+              <span class="quote-word" style="--quote-delay:820ms">is</span>
+              <span class="quote-word" style="--quote-delay:880ms">every</span>
+              <span class="quote-word" style="--quote-delay:940ms">student’s</span>
+              <span class="quote-word quote-emphasis" style="--quote-delay:1020ms">fundamental</span>
+              <span class="quote-word quote-emphasis" style="--quote-delay:1080ms">instrument</span>
+              <span class="quote-word quote-emphasis" style="--quote-delay:1140ms">of</span>
+              <span class="quote-word quote-emphasis" style="--quote-delay:1200ms">economic</span>
+              <span class="quote-word quote-emphasis" style="--quote-delay:1260ms">sovereignty.”</span>
+            </blockquote>
+<div class="flex flex-row items-center gap-3">
+<img alt="Mr. T. Iyamperumal, Founder of CSC" class="h-16 w-16 rounded-full " height="64" src="https://res.cloudinary.com/daxbz5a8b/image/upload/v1751644921/founder_pmxjlf.png" width="64">
+<div class="flex flex-col items-start">
+<p class="font-body text-sm font-bold text-on-surface tracking-wide">Mr. T. Iyamperumal, M.E.</p>
+<p class="font-body text-xs text-secondary tracking-widest uppercase mt-0.5">Founder, CSC</p>
+</div>
+</div>
+</div>
+</div>
+
+
+</section>
+<!-- Branch Heads -->
+<section aria-labelledby="branch-head-name" class="branch-head-band w-full">
+<div class="branch-head-band__sequence mx-auto max-w-6xl">
+<div aria-label="Branch Heads Mrs. Safrin and Habzar" class="branch-head-band__mark">
+<img alt="Mrs. Safrin, Branch Head at CSC Computer Education" class="branch-head-band__circle branch-head-band__circle--left" height="156" src="./safrin full image 2.jpeg" width="156"/>
+<img alt="Habzar, Branch Head at CSC Computer Education" class="branch-head-band__circle branch-head-band__circle--right" height="156" src="./habzar-full.webp" width="156"/>
+</div>
+<div class="branch-head-band__content">
+<span class="branch-head-band__eyebrow font-label text-[11px] font-semibold uppercase tracking-[.24em]">Branch Heads</span>
+<h3 class="branch-head-band__name mt-1 font-headline text-3xl font-normal leading-tight sm:text-4xl" id="branch-head-name">Habzar &amp; Safrin </h3>
+<p class="branch-head-band__location mt-1 font-body text-sm sm:text-base">CSC Computer Education <span aria-hidden="true">·</span> Puliampatti</p>
+<p class="branch-head-band__vision mt-3 font-body text-sm leading-relaxed sm:text-base">Our vision is to make quality computer education accessible to every learner, building practical skills, confidence, and opportunities for a stronger future.</p>
+</div>
+</div>
+</section><!-- ==========================================
+             SECTION 3: CURATED LEARNING PATHWAYS
+             ========================================== -->
+<section class="w-full mx-auto px-4 sm:px-6 lg:px-12 py-16 sm:py-20 lg:py-32 flex flex-col gap-8 sm:gap-10 overflow-hidden" id="pathways">
+<div class="flex flex-col items-center gap-3 text-center">
+<span class="text-xs font-semibold uppercase tracking-widest text-primary font-label">Structured Curricula</span>
+<h2 class="font-headline text-3xl sm:text-5xl text-on-surface font-light">Choose your learning path</h2>
+<p class="text-sm sm:text-base text-secondary max-w-2xl">
+Explore Technology &amp; Data Careers or Office, Accounting &amp; Business Skills. Open a folder to preview courses for your goals.
+</p>
+</div>
+<div id="pathways-react-root"></div>
+<details class="group w-full max-w-3xl mx-auto -mt-5 sm:-mt-6 border-t border-outline-variant/50 pt-3">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-3 text-xs sm:text-sm font-semibold text-secondary hover:text-primary focus-visible:outline-2 focus-visible:outline-primary">
+<span>Certificate and career FAQs</span>
+<span aria-hidden="true" class="material-symbols-outlined text-lg transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+<div>
+<h3 class="text-xs sm:text-sm font-semibold text-on-surface">How will I receive my course completion certificate?</h3>
+<p class="mt-1 text-xs leading-relaxed text-secondary">After completing your course, you will receive a course completion certificate from CSC Computer Education. <u>A physical certificate will be presented during a certificate-awarding function.</u> Contact the centre to confirm the course requirements and function details.</p>
+</div>
+<div>
+<h3 class="text-xs sm:text-sm font-semibold text-on-surface">Can the centre help me find job opportunities?</h3>
+<p class="mt-1 text-xs leading-relaxed text-secondary">Our team can guide you toward relevant openings and help with applications when opportunities are available. Hiring depends on vacancies, employer requirements, and your skills, so placement cannot be guaranteed.</p>
+</div>
+</div>
+</details>
+</section>
+<!-- ==========================================
+             SECTION 4: ILLUSTRATIVE LEARNER JOURNEYS
+             ========================================== -->
+<div id="learner-journeys-react-root"></div>
+<!-- ==========================================
+             SECTION 5: IMMERSIVE LAB LIFE SHOWCASE
+             ========================================== -->
+<section class="w-full bg-surface-container py-16 sm:py-20 lg:py-32 overflow-hidden" id="lab-life">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-10 sm:gap-12 lg:gap-16 items-center">
+<!-- Visual Split: Lab session photography -->
+<div class="lg:col-span-6 order-2 lg:order-1 relative">
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden shadow-xl bg-surface">
+<div class="absolute inset-0" id="lab-panorama-react-root"></div>
+</div>
+</div>
+<!-- Content Split: Philosophy & Highlights -->
+<div class="lg:col-span-6 order-1 lg:order-2 flex flex-col gap-6 sm:gap-8">
+<div class="flex flex-col gap-3">
+<span class="text-xs font-semibold uppercase tracking-widest text-primary font-label">The Practical Imperative</span>
+<h2 class="font-headline text-3xl sm:text-5xl text-on-surface font-light leading-tight">
+                Theory is spoken.<br/><span class="italic text-primary">Mastery is built.</span>
+</h2>
+</div>
+<p class="font-body text-sm sm:text-base text-secondary leading-relaxed">
+              At our Puliampatti centre, students don’t merely read code from blackboards. Each learner works on their assigned modern PC station with high-speed internet and backup power for uninterrupted practice.
+            </p>
+<!-- Highlights List -->
+<div class="flex flex-col gap-4">
+<div class="flex items-start gap-3">
+<div class="w-6 h-6 rounded-full bg-primary/10 flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-primary text-sm">schedule</span>
+</div>
+<div>
+<h3 class="text-sm font-semibold text-on-surface font-headline">College &amp; Shift Friendly Timing</h3>
+<p class="text-xs text-secondary mt-0.5">Morning, afternoon, evening, and weekend options help learners fit classes around their daily routines.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+
+</div>
+<div class="flex items-start gap-3">
+<div class="w-6 h-6 rounded-full bg-primary/10 flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-primary text-sm">forum</span>
+</div>
+<div>
+<h3 class="text-sm font-semibold text-on-surface font-headline">Real-time Doubt Clarification</h3>
+<p class="text-xs text-secondary mt-0.5">Full-time resident tutors sitting right alongside you to unblock syntax errors instantly.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<!-- ==========================================
+             SECTION 6: FRICTIONLESS NEXT STEP / BOOKING
+             ========================================== -->
+<section class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-16 sm:py-20 lg:py-32 overflow-hidden" id="quick-booking">
+<div class="p-6 sm:p-12 lg:p-16 rounded-3xl bg-surface-container-low shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-center">
+<!-- Invitation details -->
+<div class="lg:col-span-5 flex flex-col gap-5 sm:gap-6">
+<span class="text-xs font-semibold uppercase tracking-widest text-primary font-label">Here to help</span>
+<h2 class="font-headline text-3xl sm:text-4xl lg:text-5xl text-on-surface font-light leading-snug">
+              Not sure which course is right for you?
+            </h2>
+<p class="text-sm sm:text-base text-secondary leading-relaxed max-w-lg">
+              Tell us what you’d like to learn. Visit us in Puliampatti or send us a message—we’ll help you find a course that fits and answer your questions about our free 30-minute demo.
+            </p>
+<!-- Direct Contact Pills -->
+<div class="flex flex-wrap gap-3 sm:gap-4 pt-2">
+<a class="px-4 sm:px-5 py-3 rounded-lg bg-surface text-on-surface font-semibold text-xs tracking-wider uppercase flex items-center gap-2 hover:bg-surface-container transition-colors shadow-sm" href="contact.html">
+<span class="material-symbols-outlined text-primary text-base">event_available</span>
+<span>Ask about a free demo</span>
+</a>
+<a class="px-4 sm:px-5 py-3 rounded-lg bg-surface text-on-surface font-semibold text-xs tracking-wider uppercase flex items-center gap-2 hover:bg-surface-container transition-colors shadow-sm" href="https://wa.me/919042473352?text=Hi%2C%20I%27d%20like%20help%20choosing%20a%20course%20and%20would%20like%20to%20ask%20about%20the%20free%2030-minute%20demo." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[#25D366] text-base">chat</span>
+<span>Message us on WhatsApp</span>
+</a>
+</div>
+<div class="text-xs text-secondary flex items-start sm:items-center gap-2 pt-2">
+<span class="material-symbols-outlined text-sm shrink-0 mt-0.5 sm:mt-0">pin_drop</span>
+<span>Drop by our Puliampatti centre for a friendly chat.</span>
+</div>
+</div>
+<div class="lg:col-span-7" id="booking-ticket-react-root"></div>
+</div>
+</section>
+<!-- ==========================================
+             SECTION 7: FREQUENTLY ASKED QUESTIONS
+             ========================================== -->
+<div id="faq-react-root"></div>
+</div>
+
+</main>
+<!-- ==========================================
+             SECTION 8: LOCATION
+             ========================================== -->
+<section aria-labelledby="location-heading" class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-10 sm:py-14" id="location">
+  <div class="mb-5 sm:mb-7">
+    <span class="text-xs font-semibold uppercase tracking-widest text-primary font-label">Visit our centre</span>
+    <h2 class="mt-2 font-headline text-3xl sm:text-4xl text-on-surface" id="location-heading">Locate Us</h2>
+    <p class="mt-2 max-w-2xl text-sm sm:text-base leading-relaxed text-secondary">
+      Find Puliampatti CSC COMPUTER EDUCATION CENTRE at BALA GOKULAM COMPLEX, 170, Sathy Main Rd, Puliampatti, Tamil Nadu 638459.
+    </p>
+  </div>
+  <div class="overflow-hidden rounded-2xl border border-outline-variant/50 bg-surface shadow-sm">
+    <iframe
+      class="block h-[300px] w-full sm:h-[380px]"
+      height="380"
+      src="https://www.google.com/maps?q=PULIAMPATTI%20CSC%20COMPUTER%20EDUCATION%20CENTRE&output=embed"
+      title="Map showing Puliampatti CSC COMPUTER EDUCATION CENTRE"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      width="1200"
+      allowfullscreen
+    ></iframe>
+    <div class="flex flex-col gap-4 p-5 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+      <address class="text-sm not-italic leading-relaxed text-secondary">
+        <strong class="font-semibold text-on-surface">Puliampatti CSC COMPUTER EDUCATION CENTRE</strong><br />
+        BALA GOKULAM COMPLEX, 170, Sathy Main Rd,<br />
+        Puliampatti, Tamil Nadu 638459
+      </address>
+      <a
+        class="inline-flex min-h-10 items-center justify-center gap-2 self-start rounded-lg border border-primary/30 px-4 py-2 text-sm font-semibold text-primary transition-colors hover:bg-primary/5 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 sm:self-center"
+        href="https://www.google.com/maps/dir/?api=1&amp;destination=PULIAMPATTI%20CSC%20COMPUTER%20EDUCATION%20CENTRE"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Get directions to CSC Computer Education on Google Maps"
+      >
+        <span aria-hidden="true" class="material-symbols-outlined text-base">location_on</span>
+        Get directions
+      </a>
+    </div>
+  </div>
+</section>
+<footer class="w-full max-w-full overflow-x-hidden bg-surface-container-low mt-16 sm:mt-24 pt-12 sm:pt-16 pb-52 lg:pb-16 text-on-surface-variant">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 sm:gap-12 pb-12 sm:pb-14">
+<div class="md:col-span-5 flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<img alt="CSC Computer Education Puliampatti logo" class="h-8 w-auto max-w-full object-contain shrink-0" height="32" loading="lazy" src="./logoCSC" width="80"/>
+<span class="font-headline text-xl font-bold tracking-tight text-on-surface">CSC Computer Education</span>
+</div>
+<p class="text-sm leading-relaxed text-secondary max-w-md">Empowering rural and semi-urban learners with gold-standard digital, technological, and software development proficiencies since 1986.</p>
+<div class="flex items-center gap-2 pt-2 text-xs text-primary font-medium tracking-wide">
+<span class="material-symbols-outlined text-base shrink-0">verified</span>
+<span>ISO 9001:2015 Certified Educational Institution</span>
+</div>
+</div>
+<div class="md:col-span-4 flex flex-col gap-3">
+<span class="text-xs font-semibold uppercase tracking-widest text-on-surface font-headline">Campus Address</span>
+<address class="text-sm text-secondary not-italic leading-relaxed">
+            Puliampatti CSC COMPUTER EDUCATION CENTRE,<br/>
+            BALA GOKULAM COMPLEX, 170, Sathy Main Rd,<br/>
+            Puliampatti, Tamil Nadu 638459
+          </address>
+</div>
+<div class="md:col-span-3 flex flex-col gap-3">
+<span class="text-xs font-semibold uppercase tracking-widest text-on-surface font-headline">Direct Desk</span>
+<div class="flex flex-col gap-1.5 text-sm text-secondary">
+<a class="hover:text-primary transition-colors" href="tel:+919042473352">+91 90424 73352</a>
+<a class="hover:text-primary transition-colors" href="https://wa.me/919042473352">Message us on WhatsApp</a>
+<a class="hover:text-primary transition-colors" href="mailto:kinginstitutecsc@gmail.com">kinginstitutecsc@gmail.com</a>
+<span class="text-xs text-secondary pt-1">Mon – Sat: 8:30 AM – 7:30 PM</span>
+</div>
+<span class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-outline-variant/60 text-primary" role="img" aria-label="Instagram link coming soon" title="Instagram link coming soon">
+<svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="0.8" fill="currentColor" stroke="none"/></svg>
+</span>
+</div>
+</div>
+<div class="pt-8 flex flex-col items-center gap-4 text-xs text-secondary text-center lg:grid lg:grid-cols-[1fr_auto_1fr] lg:items-center lg:text-left">
+<p class="order-1 lg:order-1 lg:justify-self-start">© 2026 CSC Computer Education, Puliampatti. All rights reserved.</p>
+<div class="order-2 lg:order-3 lg:justify-self-end flex flex-wrap items-center justify-center gap-4">
+<a class="hover:text-primary transition-colors" href="about.html">About Us</a>
+<a class="hover:text-primary transition-colors" href="courses.html">Courses</a>
+<a class="hover:text-primary transition-colors" href="batches-fees.html">Batch timing</a>
+<a class="hover:text-primary transition-colors" href="contact.html">Contact</a>
+<a class="hover:text-primary transition-colors" href="privacy.html">Privacy Policy</a>
+</div>
+<a class="order-3 lg:order-2 lg:justify-self-center inline-flex items-center gap-3 rounded-xl border border-outline-variant/60 bg-surface px-3.5 py-2 text-left hover:border-primary transition-colors" href="https://www.linkedin.com/in/yogesh-sanmugam-/" rel="noopener noreferrer" target="_blank">
+<img alt="Yogesh profile photo" class="h-9 w-9 shrink-0 rounded-full object-cover" height="36" loading="lazy" src="./yogesh-img.jfif" width="36"/>
+<span class="flex flex-col leading-tight">
+<span class="text-[10px] font-semibold uppercase tracking-wider text-secondary">By</span>
+<span class="text-xs font-bold tracking-wide text-on-surface">YOGESH</span>
+</span>
+</a>
+</div>
+</div>
+</footer>
+<button aria-label="Back to top" class="back-to-top inline-flex h-11 w-11 items-center justify-center rounded-full bg-primary text-on-primary shadow-lg hover:bg-primary-container focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2" id="back-to-top" type="button" title="Back to top">
+<span aria-hidden="true" class="material-symbols-outlined">arrow_upward</span>
+</button>
+<script src="./dist/home-react.bundle.js" defer></script>
+<script>
+  (() => {
+    const progressBar = document.getElementById('reading-progress-bar');
+    const backToTop = document.getElementById('back-to-top');
+    const menuToggle = document.getElementById('mobile-navigation-toggle');
+    const mobileMenu = document.getElementById('mobile-navigation');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const isMobileViewport = window.matchMedia('(max-width: 767px)').matches;
+    const hero = document.querySelector('[data-hero-entrance]');
+    const heroTrustSlot = hero ? hero.querySelector('[data-hero-trust-slot]') : null;
+    const heroTrust = heroTrustSlot ? heroTrustSlot.querySelector('[data-hero-trust-badges]') : null;
+    const siteHeader = document.querySelector('header');
+    const desktopNav = document.getElementById('desktop-navigation');
+    const desktopLinks = desktopNav ? [...desktopNav.querySelectorAll('.hero-nav-item')] : [];
+    const shouldPlayHeroEntrance = document.documentElement.classList.contains('hero-entrance-pending');
+    let heroTrustReady = false;
+
+    const wait = (milliseconds) => new Promise((resolve) => window.setTimeout(resolve, milliseconds));
+    const reveal = (element) => element.classList.add('is-revealed');
+
+    const setActiveLink = (sectionId) => {
+      const nextLink = desktopLinks.find((link) =>
+        link.dataset.path === sectionId || link.getAttribute('href') === `#${sectionId}`
+      );
+      if (!nextLink) return;
+
+      desktopLinks.forEach((link) => {
+        if (link === nextLink) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+      window.dispatchEvent(new CustomEvent('gooey-nav-active-change', {
+        detail: { index: desktopLinks.indexOf(nextLink) }
+      }));
+    };
+
+    const updateHeroTrustPosition = () => {
+      if (!hero || !heroTrustSlot || !heroTrust || !siteHeader) return;
+
+      const headerBottom = siteHeader.getBoundingClientRect().bottom;
+      const shouldStick = heroTrustReady && hero.getBoundingClientRect().bottom <= headerBottom;
+      const isSticky = heroTrustSlot.classList.contains('is-sticky');
+
+      if (shouldStick && !isSticky) {
+        const badgeHeights = Array.from(heroTrust.children, (badge) => badge.getBoundingClientRect().height);
+        heroTrustSlot.style.height = `${Math.max(...badgeHeights)}px`;
+        heroTrustSlot.classList.add('is-sticky');
+      } else if (!shouldStick && isSticky) {
+        heroTrustSlot.classList.remove('is-sticky');
+        heroTrustSlot.style.removeProperty('height');
+      }
+    };
+
+    if (desktopNav) {
+      desktopNav.addEventListener('click', (event) => {
+        const link = event.target.closest('.hero-nav-item');
+        if (!link || !desktopNav.contains(link)) return;
+        const href = link.getAttribute('href') || '';
+        setActiveLink(href.length > 1 ? href.slice(1) : link.dataset.path);
+      });
+    };
+
+    if (reducedMotion || !shouldPlayHeroEntrance) {
+      document.documentElement.classList.remove('hero-entrance-pending');
+      heroTrustReady = true;
+      updateHeroTrustPosition();
+    } else if (hero) {
+      (async () => {
+        await wait(250);
+        reveal(hero.querySelector('.hero-heading'));
+        await wait(2260);
+
+        const trustBadges = hero.querySelector('[data-hero-trust]');
+        if (trustBadges) reveal(trustBadges);
+        reveal(hero.querySelector('[data-hero-description]'));
+        await wait(isMobileViewport ? 150 : 550);
+
+        for (const element of hero.querySelectorAll('.hero-actions .hero-reveal')) {
+          reveal(element);
+          await wait(isMobileViewport ? 110 : 350);
+        }
+
+        const heroStats = hero.querySelector('.hero-stats');
+        if (heroStats) {
+          reveal(heroStats);
+          for (const element of heroStats.querySelectorAll('.hero-reveal')) {
+            reveal(element);
+            await wait(isMobileViewport ? 100 : 350);
+          }
+        }
+
+        await wait(isMobileViewport ? 250 : 1000);
+        const headerReveal = document.querySelector('header .hero-reveal');
+        if (headerReveal) headerReveal.classList.add('is-revealed');
+        const navItems = document.querySelectorAll('header .hero-nav-item');
+        for (const [index, element] of navItems.entries()) {
+          reveal(element);
+          if (index === 0 && desktopNav) desktopNav.classList.add('is-nav-visible');
+          await wait(isMobileViewport ? 60 : 120);
+        }
+        if (menuToggle) reveal(menuToggle);
+        const admissionsBadge = hero.querySelector('.admissions-badge');
+        if (admissionsBadge) {
+          reveal(admissionsBadge);
+          admissionsBadge.classList.add('is-highlighted');
+        }
+        await wait(isMobileViewport ? 300 : 550);
+        heroTrustReady = true;
+        document.documentElement.classList.remove('hero-entrance-pending');
+        updateHeroTrustPosition();
+      })();
+    } else {
+      document.documentElement.classList.remove('hero-entrance-pending');
+      heroTrustReady = true;
+    }
+
+    const updateScrollUI = () => {
+      const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = scrollableHeight > 0 ? window.scrollY / scrollableHeight : 0;
+      progressBar.style.transform = `scaleX(${progress})`;
+      backToTop.classList.toggle('is-visible', window.scrollY > 500);
+      updateHeroTrustPosition();
+    };
+
+    window.addEventListener('scroll', updateScrollUI, { passive: true });
+    window.addEventListener('resize', updateScrollUI);
+    updateScrollUI();
+
+    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' }));
+
+    const setMenuOpen = (open) => {
+      mobileMenu.classList.toggle('hidden', !open);
+      menuToggle.setAttribute('aria-expanded', String(open));
+      menuToggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+      menuToggle.querySelector('.material-symbols-outlined').textContent = open ? 'close' : 'menu';
+    };
+
+    menuToggle.addEventListener('click', () => setMenuOpen(menuToggle.getAttribute('aria-expanded') !== 'true'));
+    mobileMenu.addEventListener('click', (event) => {
+      if (event.target.closest('a')) setMenuOpen(false);
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && menuToggle.getAttribute('aria-expanded') === 'true') {
+        setMenuOpen(false);
+        menuToggle.focus();
+      }
+    });
+
+    const sections = [...document.querySelectorAll('main section[id], body > section[id]')];
+
+    if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll('main section:not([data-hero-entrance]) > div, main section:not([data-hero-entrance]) .group').forEach((element) => {
+        element.classList.add('reveal-on-scroll');
+        revealObserver.observe(element);
+      });
+
+      const branchHeadBand = document.querySelector('.branch-head-band');
+      if (branchHeadBand) {
+        document.documentElement.classList.remove('branch-head-motion-pending');
+        if (reducedMotion) {
+          branchHeadBand.classList.add('is-animating');
+        } else {
+          const branchHeadObserver = new IntersectionObserver((entries, observer) => {
+            if (!entries[0].isIntersecting) return;
+            observer.unobserve(branchHeadBand);
+            branchHeadBand.classList.add('is-animating');
+          }, { threshold: 0.25 });
+          branchHeadObserver.observe(branchHeadBand);
+        }
+      } else {
+        document.documentElement.classList.remove('branch-head-motion-pending');
+      }
+
+      const sectionObserver = new IntersectionObserver((entries) => {
+        const visibleSection = entries.find((entry) => entry.isIntersecting);
+        if (visibleSection) setActiveLink(visibleSection.target.id);
+      }, { rootMargin: '-25% 0px -65% 0px' });
+      sections.forEach((section) => sectionObserver.observe(section));
+    } else {
+      document.documentElement.classList.remove('branch-head-motion-pending');
+      const branchHeadBand = document.querySelector('.branch-head-band');
+      if (branchHeadBand) {
+        branchHeadBand.classList.add('is-animating');
+      }
+      setActiveLink('vision');
+    }
+
+    const coreCreedQuote = document.getElementById('core-creed-quote');
+    if (coreCreedQuote) {
+      if (reducedMotion) {
+        coreCreedQuote.classList.add('is-quoted');
+      } else if ('IntersectionObserver' in window) {
+        const quoteObserver = new IntersectionObserver((entries, observer) => {
+          if (!entries[0].isIntersecting) return;
+          coreCreedQuote.classList.add('is-quoted');
+          observer.unobserve(coreCreedQuote);
+        }, { threshold: 0.55 });
+        quoteObserver.observe(coreCreedQuote);
+      } else {
+        coreCreedQuote.classList.add('is-quoted');
+      }
+    }
+
+    const kineticDemo = document.querySelector('[data-kinetic-demo]');
+    if (kineticDemo) {
+      const scatterOffsets = [
+        [-.8, .45, -14], [.55, -.65, 12], [-.42, .7, -9], [1, -.3, 15], [-.9, -.5, -12],
+        [.7, .5, 9], [-.6, -.35, 13], [.9, .55, -16], [-.75, .3, 8], [.45, -.7, -11],
+        [-.95, .6, 14], [.65, -.4, -8], [-.5, .65, 11], [.8, -.55, -13], [-.7, -.45, 10]
+      ];
+      kineticDemo.querySelectorAll('.kinetic-letter').forEach((letter, index) => {
+        const [x, y, rotation] = scatterOffsets[index % scatterOffsets.length];
+        letter.style.setProperty('--letter-delay', `${850 + index * 55}ms`);
+        letter.style.setProperty('--scatter-x', `${x}em`);
+        letter.style.setProperty('--scatter-y', `${y}em`);
+        letter.style.setProperty('--scatter-turn', `${rotation}deg`);
+      });
+
+      const replayKineticDemo = () => {
+        if (reducedMotion) return;
+        kineticDemo.classList.remove('is-playing');
+        kineticDemo.classList.add('is-armed');
+        void kineticDemo.offsetWidth;
+        kineticDemo.classList.remove('is-armed');
+        kineticDemo.classList.add('is-playing');
+      };
+
+      document.getElementById('replay-title-animation').addEventListener('click', replayKineticDemo);
+      if (reducedMotion) {
+        kineticDemo.classList.remove('is-armed');
+      } else if ('IntersectionObserver' in window) {
+        kineticDemo.classList.add('is-armed');
+        const titleCardObserver = new IntersectionObserver((entries, observer) => {
+          if (!entries[0].isIntersecting) return;
+          replayKineticDemo();
+          observer.unobserve(kineticDemo);
+        }, { threshold: 0.4 });
+        titleCardObserver.observe(kineticDemo);
+      } else {
+        replayKineticDemo();
+      }
+    }
+  })();
+</script>
+<script src="./site-navigation.js"></script>
+</body></html>

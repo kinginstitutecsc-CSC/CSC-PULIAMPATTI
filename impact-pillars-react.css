@@ -1,0 +1,202 @@
+.impact-pillars-grid {
+  perspective: 1200px;
+}
+
+.impact-pillar-card {
+  --impact-rotate-x: 0deg;
+  --impact-rotate-y: 0deg;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  min-height: 21rem;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border: 1px solid rgba(112, 91, 61, 0.09);
+  border-radius: 1rem;
+  background: #fffdfa;
+  box-shadow: 0 5px 16px rgba(58, 48, 42, 0.06);
+  transform: perspective(1000px) rotateX(var(--impact-rotate-x)) rotateY(var(--impact-rotate-y));
+  transform-style: preserve-3d;
+  transition: transform 220ms cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 220ms ease, border-color 220ms ease;
+}
+
+.impact-pillar-card::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: radial-gradient(circle at var(--impact-spot-x, 50%) var(--impact-spot-y, 50%), rgba(194, 101, 42, 0.11), transparent 58%);
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 220ms ease;
+}
+
+.impact-pillar-card:hover,
+.impact-pillar-card:focus-within {
+  border-color: rgba(194, 101, 42, 0.3);
+  box-shadow: 0 18px 38px rgba(58, 48, 42, 0.13);
+  transform: perspective(1000px) rotateX(var(--impact-rotate-x)) rotateY(var(--impact-rotate-y)) translateY(-4px);
+}
+
+.impact-pillar-card:hover::before,
+.impact-pillar-card:focus-within::before {
+  opacity: 1;
+}
+
+.impact-pillar-card__content,
+.impact-pillar-card__footer {
+  position: relative;
+}
+
+.impact-pillar-card__topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.impact-pillar-card__number {
+  color: #c2652a;
+  font: 400 1.8rem/1 "EB Garamond", Georgia, serif;
+}
+
+.impact-pillar-card__icon {
+  color: #786c61;
+  font-size: 1.4rem;
+  transition: color 180ms ease, transform 180ms ease;
+}
+
+.impact-pillar-card:hover .impact-pillar-card__icon,
+.impact-pillar-card:focus-within .impact-pillar-card__icon {
+  color: #c2652a;
+  transform: scale(1.08);
+}
+
+.impact-pillar__heading {
+  margin: 0 0 1rem;
+  color: #3a302a;
+  font: 400 1.55rem/1.2 "EB Garamond", Georgia, serif;
+}
+
+.impact-pillar-card__description {
+  margin: 0;
+  color: #6d6259;
+  font: 400 0.88rem/1.75 Manrope, sans-serif;
+}
+
+.impact-pillar__lead {
+  color: #67411e;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: rgba(194, 101, 42, 0.48);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.2em;
+  text-decoration-skip-ink: auto;
+}
+
+.impact-pillar-card__details {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 300ms ease, opacity 220ms ease, margin-top 220ms ease;
+}
+
+.impact-pillar-card__details.is-open {
+  max-height: 12rem;
+  margin-top: 1rem;
+  opacity: 1;
+}
+
+.impact-pillar-card__detail-list {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.impact-pillar-card__detail-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: #51453c;
+  font: 600 0.75rem/1.45 Manrope, sans-serif;
+}
+
+.impact-pillar-card__detail-list li::before {
+  width: 0.38rem;
+  height: 0.38rem;
+  flex: none;
+  border-radius: 50%;
+  background: #c2652a;
+  content: "";
+}
+
+.impact-pillar-card__footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.impact-pillar-card__tagline {
+  color: #786c61;
+  font: 700 0.62rem/1.5 Manrope, sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.impact-pillar-card__toggle {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.4rem 0.5rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: #a94f1f;
+  cursor: pointer;
+  font: 700 0.72rem/1 Manrope, sans-serif;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.impact-pillar-card__toggle:hover,
+.impact-pillar-card__toggle:focus-visible {
+  background: rgba(194, 101, 42, 0.1);
+  color: #7d3b18;
+}
+
+.impact-pillar-card__toggle:focus-visible {
+  outline: 2px solid #c2652a;
+  outline-offset: 2px;
+}
+
+.impact-pillar-card__toggle .material-symbols-outlined {
+  font-size: 1.1rem;
+}
+
+@media (max-width: 767px) {
+  .impact-pillar-card {
+    min-height: 18rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .impact-pillar-card,
+  .impact-pillar-card::before,
+  .impact-pillar-card__icon,
+  .impact-pillar-card__details,
+  .impact-pillar-card__toggle {
+    transition: none;
+  }
+
+  .impact-pillar-card,
+  .impact-pillar-card:hover,
+  .impact-pillar-card:focus-within {
+    transform: none;
+  }
+}

@@ -1,0 +1,159 @@
+.booking-ticket-shell {
+  width: 100%;
+  min-width: 0;
+}
+
+.demo-booking-ticket {
+  --tt-edge: #c6a889;
+  margin-inline: auto;
+}
+
+.demo-booking-ticket.tear-ticket[data-disabled] {
+  opacity: 0.88;
+}
+
+.demo-booking-ticket .tear-ticket__paper--stub {
+  background: linear-gradient(155deg, #a9643b, #754023);
+}
+
+.demo-ticket-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  color: #382b24;
+}
+
+.demo-ticket-form {
+  position: absolute;
+  inset: 14px;
+  display: flex;
+  box-sizing: border-box;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0;
+  padding: 18px;
+  border: 1px solid #eadfd1;
+  border-radius: 14px;
+  background: rgb(255 253 249 / 97%);
+  color: #382b24;
+  box-shadow: 0 8px 24px rgb(56 43 36 / 16%);
+  text-shadow: none;
+}
+
+.demo-ticket-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px 10px;
+}
+
+.demo-ticket-field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+  color: #554337;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.demo-ticket-field b {
+  color: #a64e2a;
+}
+
+.demo-ticket-field input,
+.demo-ticket-field select {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  height: 36px;
+  padding: 0 8px;
+  border: 1px solid #dacbb9;
+  border-radius: 7px;
+  background: #fff;
+  color: #382b24;
+  font: inherit;
+  font-size: 12px;
+  outline: none;
+}
+
+.demo-ticket-field input::placeholder {
+  color: #948477;
+  opacity: 1;
+}
+
+.demo-ticket-field input:focus,
+.demo-ticket-field select:focus {
+  border-color: #a9643b;
+  box-shadow: 0 0 0 2px rgb(169 100 59 / 18%);
+}
+
+.demo-ticket-field--course {
+  grid-column: 1 / -1;
+}
+
+.demo-ticket-stub {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px;
+  color: #fff8ee;
+  text-align: center;
+}
+
+.demo-ticket-stub strong {
+  max-width: 150px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 18px;
+  line-height: 1.08;
+}
+
+.demo-ticket-stub__copy {
+  max-width: 150px;
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.demo-ticket-stub__action {
+  margin-top: 4px;
+  padding: 6px 10px;
+  border: 1px solid rgb(255 248 238 / 58%);
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 640px) {
+  .demo-ticket-form {
+    inset: 12px;
+    padding: 11px;
+  }
+
+  .demo-ticket-fields {
+    gap: 7px;
+  }
+
+  .demo-ticket-field {
+    font-size: 10px;
+  }
+
+  .demo-ticket-field input,
+  .demo-ticket-field select {
+    height: 34px;
+    padding-inline: 6px;
+    font-size: 11px;
+  }
+
+  .demo-ticket-stub {
+    gap: 6px;
+    padding: 12px 16px;
+  }
+}
