@@ -9,32 +9,32 @@
 
 ## Key Pages
 
-- [Home](https://csc-puliyampatti.vercel.app/index.html): Overview, founder vision, learning pathways, lab features, FAQs, and free 30-minute demo booking.
-- [All Courses](https://csc-puliyampatti.vercel.app/courses.html): Full catalog of 19 courses across Technology & Data Careers and Office, Accounting & Business Skills.
-- [Our Lab & Student Work](https://csc-puliyampatti.vercel.app/our-lab.html): 1:1 PC lab infrastructure, resident tutor support, and hands-on learning environment.
-- [Batch Timings](https://csc-puliyampatti.vercel.app/batches-fees.html): Morning (7:00 AM–11:30 AM), Mid-day, Evening (4:00 PM–8:00 PM), and Weekend batch schedules.
-- [Contact & Admissions](https://csc-puliyampatti.vercel.app/contact.html): Puliampatti branch directions, WhatsApp/call links, and course enquiry details.
-- [About Us](https://csc-puliyampatti.vercel.app/about.html): Institute history since 1986, ISO 9001:2015 certification, and 1:1 lab philosophy.
-- [Privacy Policy](https://csc-puliyampatti.vercel.app/privacy.html): Enquiry and student contact data handling policy.
+- [Home](https://csc-puliampatti.vercel.app/index.html): Overview, founder vision, learning pathways, lab features, FAQs, and free 30-minute demo booking.
+- [All Courses](https://csc-puliampatti.vercel.app/courses.html): Full catalog of 19 courses across Technology & Data Careers and Office, Accounting & Business Skills.
+- [Our Lab & Student Work](https://csc-puliampatti.vercel.app/our-lab.html): 1:1 PC lab infrastructure, resident tutor support, and hands-on learning environment.
+- [Batch Timings](https://csc-puliampatti.vercel.app/batches-fees.html): Morning (7:00 AM–11:30 AM), Mid-day, Evening (4:00 PM–8:00 PM), and Weekend batch schedules.
+- [Contact & Admissions](https://csc-puliampatti.vercel.app/contact.html): Puliampatti branch directions, WhatsApp/call links, and course enquiry details.
+- [About Us](https://csc-puliampatti.vercel.app/about.html): Institute history since 1986, ISO 9001:2015 certification, and 1:1 lab philosophy.
+- [Privacy Policy](https://csc-puliampatti.vercel.app/privacy.html): Enquiry and student contact data handling policy.
 
 ## Courses Offered (19 Programs)
 
-- [Honours Diploma in Computer Application (Tally) — 450 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=hdca-tally)
-- [Honours Diploma in Computer Application (Programming) — 450 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=hdca-program)
-- [Honours Diploma in Full Stack Developer — 450 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=hdfd)
-- [Advanced Diploma in Artificial Intelligence & Data Science — 150 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=adad)
-- [Advanced Diploma in Data Analytics — 150 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=adda)
-- [Advanced Diploma in Data Analyst Using R — 150 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=adr)
-- [Diploma in Cybersecurity & Ethical Hacking — 150 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=dce)
-- [Diploma in Full Stack Java Developer — 150 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=dfjd)
-- [Diploma in Full Stack Python Developer — 150 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=dfpd)
-- [Diploma in Cloud Computing — 150 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=dcc)
-- [Diploma in Big Data Analytics — 150 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=dbda)
-- [Advanced Diploma in Python Programming — 150 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=adpp)
-- [Advanced Diploma in Java Programming — 150 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=adjp)
-- [Diploma in Computer Application (Tally) — 225 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=dca-tally)
-- [Diploma in Computer Application (Programming) — 225 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=dca-programming)
-- [Advanced Diploma in Computer Application — 225 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=adca)
-- [TallyPrime - Certified Computer Accountant (CCA) — 115 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=tally-prime)
-- [Diploma in MS-Office — 75 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=dmo)
-- [Certificate Course in Advanced Excel — 75 Hrs](https://csc-puliyampatti.vercel.app/course-detail.html?course=ccae)
+- [Honours Diploma in Computer Application (Tally) — 450 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=hdca-tally)
+- [Honours Diploma in Computer Application (Programming) — 450 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=hdca-program)
+- [Honours Diploma in Full Stack Developer — 450 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=hdfd)
+- [Advanced Diploma in Artificial Intelligence & Data Science — 150 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=adad)
+- [Advanced Diploma in Data Analytics — 150 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=adda)
+- [Advanced Diploma in Data Analyst Using R — 150 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=adr)
+- [Diploma in Cybersecurity & Ethical Hacking — 150 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=dce)
+- [Diploma in Full Stack Java Developer — 150 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=dfjd)
+- [Diploma in Full Stack Python Developer — 150 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=dfpd)
+- [Diploma in Cloud Computing — 150 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=dcc)
+- [Diploma in Big Data Analytics — 150 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=dbda)
+- [Advanced Diploma in Python Programming — 150 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=adpp)
+- [Advanced Diploma in Java Programming — 150 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=adjp)
+- [Diploma in Computer Application (Tally) — 225 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=dca-tally)
+- [Diploma in Computer Application (Programming) — 225 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=dca-programming)
+- [Advanced Diploma in Computer Application — 225 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=adca)
+- [TallyPrime - Certified Computer Accountant (CCA) — 115 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=tally-prime)
+- [Diploma in MS-Office — 75 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=dmo)
+- [Certificate Course in Advanced Excel — 75 Hrs](https://csc-puliampatti.vercel.app/course-detail.html?course=ccae)
