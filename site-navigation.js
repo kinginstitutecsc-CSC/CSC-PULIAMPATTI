@@ -29,7 +29,7 @@
 
   const backButton = document.createElement('a');
   backButton.className = 'site-back-button';
-  backButton.href = 'index.html';
+  backButton.href = '/';
   backButton.setAttribute('aria-label', 'Go back to the previous page');
   backButton.title = 'Go back to the previous page';
   backButton.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="m12 19-7-7 7-7"></path></svg><span class="site-back-button__label">Back</span>';

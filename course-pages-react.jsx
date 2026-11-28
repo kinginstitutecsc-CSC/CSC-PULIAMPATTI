@@ -25,7 +25,7 @@ function CourseCard({ course }) {
       </div>
       <a
         className="mt-6 block w-full rounded-xl bg-slate-900 px-4 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-blue-600"
-        href={`course-detail.html?course=${encodeURIComponent(course.id)}`}
+        href={`/course-detail?course=${encodeURIComponent(course.id)}`}
       >
         Explore curriculum <span className="card-action-arrow" aria-hidden="true">→</span>
       </a>
@@ -139,7 +139,7 @@ function formatOutcome(outcome, highlights = []) {
 }
 
 function CourseDetailContent({ course }) {
-  const courseUrl = `contact.html?course=${encodeURIComponent(course.title)}`;
+  const courseUrl = `/contact?course=${encodeURIComponent(course.title)}`;
 
   useEffect(() => {
     document.title = `${course.title} (${course.duration}) | CSC Computer Education, Puliampatti`;
@@ -151,7 +151,7 @@ function CourseDetailContent({ course }) {
     if (!navigationBookingLink) return undefined;
     navigationBookingLink.href = courseUrl;
     return () => {
-      navigationBookingLink.href = 'index.html#quick-booking';
+      navigationBookingLink.href = '/#quick-booking';
     };
   }, [course.description, course.duration, course.title, courseUrl]);
 
@@ -159,7 +159,7 @@ function CourseDetailContent({ course }) {
     <main className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-4 py-10 sm:px-6 sm:py-14 lg:grid-cols-12">
       <div className="space-y-10 lg:col-span-8">
         <div className="space-y-3">
-          <a href="courses.html" className="inline-flex items-center text-xs font-semibold text-blue-600 hover:underline">← Back to all courses</a>
+          <a href="/courses" className="inline-flex items-center text-xs font-semibold text-blue-600 hover:underline">← Back to all courses</a>
           <div className="flex flex-wrap items-center gap-2">
             {course.code && (
               <span className="rounded-md bg-blue-100 px-2.5 py-1 text-xs font-bold uppercase tracking-wider text-blue-800">{course.code}</span>
@@ -255,7 +255,7 @@ function CourseDetailContent({ course }) {
           </ul>
           <div className="space-y-2.5 pt-2">
             <a href={courseUrl} className="block w-full rounded-xl bg-blue-600 px-4 py-3.5 text-center text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700">Enquire about this course</a>
-            <a href="batches-fees.html" className="block w-full rounded-xl border border-slate-300 px-4 py-2.5 text-center text-xs font-semibold text-slate-800 transition hover:bg-slate-50">See class times</a>
+            <a href="/batches-fees" className="block w-full rounded-xl border border-slate-300 px-4 py-2.5 text-center text-xs font-semibold text-slate-800 transition hover:bg-slate-50">See class times</a>
           </div>
         </div>
       </aside>
@@ -272,7 +272,7 @@ export function CourseDetail() {
       <main className="mx-auto max-w-3xl px-4 py-16 text-center sm:px-6">
         <h1 className="text-3xl font-bold text-slate-900">Course not found</h1>
         <p className="mt-3 text-sm text-slate-600">Choose a course from the catalog to see its learning hours, learning outcomes, and curriculum.</p>
-        <a href="courses.html" className="mt-6 inline-flex rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-700">Browse all courses</a>
+        <a href="/courses" className="mt-6 inline-flex rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-700">Browse all courses</a>
       </main>
     );
   }

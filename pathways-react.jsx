@@ -70,7 +70,7 @@ function PathwayCard({ pathway }) {
         <p className="pathway-course-count">{pathway.items.length} courses · {pathway.audience}</p>
         <a
           className="pathways-cta-link pathways-cta-link--browse mt-4"
-          href={`./courses.html?track=${encodeURIComponent(pathway.id)}#course-catalog-react-root`}
+          href={`/courses?track=${encodeURIComponent(pathway.id)}#course-catalog-react-root`}
         >
           Browse {pathway.label}
           <span aria-hidden="true" className="material-symbols-outlined">arrow_forward</span>
@@ -89,7 +89,7 @@ export default function PathwaysSection() {
       <div className="pathways-cta">
         <a
           className="pathways-cta-link pathways-cta-link--all"
-          href="./courses.html#course-catalog-react-root"
+          href="/courses#course-catalog-react-root"
         >
           Explore all courses
           <svg
