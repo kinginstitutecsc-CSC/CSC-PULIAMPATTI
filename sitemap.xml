@@ -7,23 +7,23 @@
   <url><loc>https://csc-puliampatti.vercel.app/contact</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
   <url><loc>https://csc-puliampatti.vercel.app/about</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
   <url><loc>https://csc-puliampatti.vercel.app/privacy</loc><lastmod>2026-11-27</lastmod><priority>0.5</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=adad</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=adda</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=dce</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=hdca-tally</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=hdca-program</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=hdfd</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=dfjd</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=dfpd</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=dcc</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=dbda</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=adr</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=adpp</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=adjp</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=dca-tally</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=dca-programming</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=adca</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=tally-prime</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=dmo</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-  <url><loc>https://csc-puliampatti.vercel.app/course-detail?course=ccae</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/adad</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/adda</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/dce</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/hdca-tally</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/hdca-program</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/hdfd</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/dfjd</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/dfpd</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/dcc</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/dbda</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/adr</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/adpp</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/adjp</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/dca-tally</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/dca-programming</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/adca</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/tally-prime</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/dmo</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://csc-puliampatti.vercel.app/courses/ccae</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
 </urlset>

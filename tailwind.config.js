@@ -4,6 +4,7 @@ module.exports = {
   content: [
     "./index.html",
     "./courses.html",
+    "./courses/*.html",
     "./course-detail.html",
     "./batches-fees.html",
     "./our-lab.html",

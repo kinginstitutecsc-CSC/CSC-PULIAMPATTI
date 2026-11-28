@@ -25,7 +25,7 @@ function CourseCard({ course }) {
       </div>
       <a
         className="mt-6 block w-full rounded-xl bg-slate-900 px-4 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-blue-600"
-        href={`/course-detail?course=${encodeURIComponent(course.id)}`}
+        href={`/courses/${encodeURIComponent(course.id)}`}
       >
         Explore curriculum <span className="card-action-arrow" aria-hidden="true">→</span>
       </a>
